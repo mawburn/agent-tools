@@ -1,0 +1,6 @@
+{
+  "name": "agent-tools",
+  "owner": { "name": "mawburn" },
+  "description": "Tools that coding agents run",
+  "plugins": []
+}

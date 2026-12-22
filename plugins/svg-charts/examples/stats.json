@@ -1,0 +1,12 @@
+{
+  "type": "stats",
+  "kicker": "Stats · headline numbers",
+  "title": "Safer battles, deeper runs, a little less gold",
+  "subtitle": "Mean of 200 bot runs, this branch against main",
+  "source": "sample data · npm run playtest",
+  "data": [
+    { "label": "Deaths per battle", "from": 2.4, "to": 1.6, "better": "down" },
+    { "label": "Stage reached", "from": 6, "to": 8, "better": "up" },
+    { "label": "Gold at stage 5", "from": 1840, "to": 1520, "better": "up" }
+  ]
+}

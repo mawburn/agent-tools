@@ -1,0 +1,9 @@
+{
+  "name": "agent-tools",
+  "private": true,
+  "description": "Tools that coding agents run",
+  "license": "MIT",
+  "pi": {
+    "skills": ["./plugins/*/plugin/skills"]
+  }
+}

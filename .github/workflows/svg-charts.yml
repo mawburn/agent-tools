@@ -1,0 +1,39 @@
+name: svg-charts
+
+on:
+  push:
+    branches: [main]
+    paths: ['plugins/**', 'test/**', '.claude-plugin/**', 'package.json', '.github/workflows/svg-charts.yml']
+  pull_request:
+    paths: ['plugins/**', 'test/**', '.claude-plugin/**', 'package.json', '.github/workflows/svg-charts.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      # The oldest version the tool supports.
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node --test "test/*.test.mjs" "plugins/svg-charts/test/*.test.mjs"
+      # Fonts differ between systems, so text is measured in a browser on each.
+      - run: node plugins/svg-charts/tools/overlap.mjs
+        if: ${{ !cancelled() }}
+        env:
+          TMPDIR: ${{ runner.temp }}
+          TEMP: ${{ runner.temp }}
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: screens-${{ matrix.os }}
+          path: ${{ runner.temp }}/svg-charts-check-*/screens.png

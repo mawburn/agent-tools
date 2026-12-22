@@ -1,0 +1,19 @@
+{
+  "type": "paired",
+  "kicker": "Paired bars · before and after",
+  "title": "Fewer deaths per battle on every stage",
+  "subtitle": "Deaths per battle, mean of 200 bot runs",
+  "source": "sample data · main vs this branch",
+  "callout": { "value": "−32%", "label": "deaths at stage 6" },
+  "data": {
+    "series": ["before", "after"],
+    "rows": [
+      { "label": "stage 1", "values": [0.8, 0.7] },
+      { "label": "stage 2", "values": [1.4, 1.1] },
+      { "label": "stage 3", "values": [2.1, 1.5] },
+      { "label": "stage 4", "values": [2.6, 1.8] },
+      { "label": "stage 5", "values": [3.0, 2.0] },
+      { "label": "stage 6", "values": [3.4, 2.3] }
+    ]
+  }
+}

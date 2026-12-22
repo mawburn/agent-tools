@@ -1,0 +1,16 @@
+{
+  "type": "dumbbell",
+  "kicker": "Dumbbell · before and after",
+  "title": "Every screen opens faster",
+  "subtitle": "Time to first frame per screen, median of 20 loads",
+  "source": "sample data · npm run preview",
+  "callout": { "value": "−51%", "label": "Title screen" },
+  "unit": "ms",
+  "data": [
+    { "label": "Battle", "before": 1530, "after": 890 },
+    { "label": "Title", "before": 1240, "after": 610 },
+    { "label": "Map", "before": 980, "after": 720 },
+    { "label": "Army", "before": 760, "after": 540 },
+    { "label": "Market", "before": 690, "after": 610 }
+  ]
+}

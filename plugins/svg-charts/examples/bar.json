@@ -1,0 +1,15 @@
+{
+  "type": "bar",
+  "kicker": "Bar · compare",
+  "title": "Five files take most of the edits",
+  "subtitle": "Changes per file in the past week",
+  "source": "git log --since=\"1 week\" main",
+  "callout": { "value": "30", "label": "edits to ui/hud.ts" },
+  "data": [
+    { "label": "ui/hud.ts", "value": 30 },
+    { "label": "ui/art/manifest.ts", "value": 28 },
+    { "label": "game/types.ts", "value": 27 },
+    { "label": "ui/app.ts", "value": 26 },
+    { "label": "game/rules.ts", "value": 26 }
+  ]
+}

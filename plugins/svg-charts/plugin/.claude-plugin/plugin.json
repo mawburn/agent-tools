@@ -1,6 +1,6 @@
 {
   "name": "svg-charts",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Turns a small JSON spec into a readable SVG chart, light and dark.",
   "author": { "name": "mawburn" },
   "license": "MIT"

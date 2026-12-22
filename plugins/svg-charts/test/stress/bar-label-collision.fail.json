@@ -1,9 +1,0 @@
-{
-  "type": "bar",
-  "title": "Two labels that shorten to the same text",
-  "source": "sample data",
-  "data": [
-    { "label": "the same very long beginning of a label, first variant, and then the same long ending of it", "value": 2 },
-    { "label": "the same very long beginning of a label, other variant, and then the same long ending of it", "value": 1 }
-  ]
-}

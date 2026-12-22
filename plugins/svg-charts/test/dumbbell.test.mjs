@@ -1,7 +1,7 @@
-// Dumbbell geometry, read back from the SVG and compared with values worked out by hand, plus the stress specs.
+// Dumbbell geometry, read back from the SVG and compared with values worked out by hand.
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { baselines, errorsFor, height, labels, marks, specFor, stress, svgFor, texts } from './helpers.mjs'
+import { baselines, errorsFor, height, labels, marks, specFor, svgFor, texts } from './helpers.mjs'
 
 const spec = specFor('dumbbell')
 const rows = (...pairs) => pairs.map(([before, after], i) => ({ label: `row ${i}`, before, after }))
@@ -125,11 +125,4 @@ test('values too small to label are refused', () => {
 test('tick labels that would be cut short are refused', () => {
   const errors = errorsFor(spec(rows([5, 5]), { unit: 'requests per second, median' }))
   assert.match(errors.join('\n'), /data: the values are too wide for the axis/)
-})
-
-stress('dumbbell', {
-  'dumbbell-label-collision.fail.json': /data\[0\]\.label and data\[1\]\.label: both shorten to/,
-  'dumbbell-negative.fail.json': /data\[0\]\.before: expected a finite number, 0 or more/,
-  'dumbbell-too-many.fail.json': /data: expected an array of 1 to 20 rows, received an array of 21/,
-  'dumbbell-too-wide.fail.json': /data: the labels and values leave too little room for the plot/,
 })

@@ -1,7 +1,7 @@
-// Paired geometry, read back from the SVG and compared with values worked out by hand, plus the stress specs.
+// Paired geometry, read back from the SVG and compared with values worked out by hand.
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { errorsFor, height, labels, marks, specFor, stress, svgFor, texts } from './helpers.mjs'
+import { errorsFor, height, labels, marks, specFor, svgFor, texts } from './helpers.mjs'
 
 const spec = specFor('paired')
 const data = (pairs, names = ['before', 'after']) => ({ series: names, rows: pairs.map((values, i) => ({ label: `row ${i}`, values })) })
@@ -120,12 +120,4 @@ test('the data is checked', () => {
   const errors = errorsFor(spec({ series: ['only'], rows: [{ label: 'x', values: [-1] }] })).join('\n')
   assert.match(errors, /data\.series: expected an array of 2 names/)
   assert.match(errors, /data\.rows\[0\]\.values\[0\]: expected a finite number, 0 or more/)
-})
-
-stress('paired', {
-  'paired-label-collision.fail.json': /data\.rows\[0\]\.label and data\.rows\[1\]\.label: both shorten to/,
-  'paired-series-collision.fail.json': /data\.series\[0\] and data\.series\[1\]: both shorten to/,
-  'paired-tiny.fail.json': /data: the values are too small to label an axis/,
-  'paired-too-many.fail.json': /data\.rows: expected an array of 1 to 12 rows, received an array of 13/,
-  'paired-value-too-wide.fail.json': /data: the values are too wide to label 12 rows/,
 })

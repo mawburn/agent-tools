@@ -1,9 +1,9 @@
-// Stacked geometry, read back from the SVG and compared with values worked out by hand, plus the stress specs.
+// Stacked geometry, read back from the SVG and compared with values worked out by hand.
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import test from 'node:test'
-import { errorsFor, height, labels, marks, specFor, stress, svgFor, texts } from './helpers.mjs'
+import { errorsFor, height, labels, marks, specFor, svgFor, texts } from './helpers.mjs'
 
 const spec = specFor('stacked')
 const table = (series, ...rows) => ({ series, rows: rows.map((values, i) => ({ label: i ? 'b' : 'abcdefghij', values })) })
@@ -91,18 +91,4 @@ test('a row needs a sum above 0', () => {
   assert.deepEqual(errorsFor(spec(table(['a', 'b'], [0, 0]))), ['data.rows[0].values: expected values that add up to more than 0, received 0'])
   // A bad value is reported once, not again as a bad sum.
   assert.equal(errorsFor(spec(table(['a', 'b'], [0, -1]))).length, 1)
-})
-
-test('the example on disk is what the spec renders', () => {
-  const read = (name) => readFileSync(join(import.meta.dirname, '../examples', name), 'utf8')
-  assert.equal(svgFor(JSON.parse(read('stacked.json'))), read('stacked.svg').replaceAll('\r\n', '\n'))
-})
-
-stress('stacked', {
-  'stacked-negative.fail.json': /data\.rows\[0\]\.values\[1\]: expected a finite number, 0 or more, received -1/,
-  'stacked-series-collision.fail.json': /data\.series\[0\] and data\.series\[1\]: both shorten to/,
-  'stacked-too-many-rows.fail.json': /data\.rows: expected an array of 1 to 10 rows, received an array of 11/,
-  'stacked-too-many-series.fail.json': /data\.series: expected an array of 2 to 5 names, received an array of 6/,
-  'stacked-total-too-wide.fail.json': /data: the totals are too wide/,
-  'stacked-zero-row.fail.json': /data\.rows\[1\]\.values: expected values that add up to more than 0, received 0/,
 })

@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "svg-charts",
-      "source": "./plugins/svg-charts",
+      "source": "./plugins/svg-charts/plugin",
       "description": "Turns a small JSON spec into a readable SVG chart, light and dark"
     }
   ]

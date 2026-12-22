@@ -1,7 +1,7 @@
-// Line geometry, read back from the SVG and compared with values worked out by hand, plus the stress specs.
+// Line geometry, read back from the SVG and compared with values worked out by hand.
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { baselines, errorsFor, height, labels, marks, specFor, stress, svgFor, texts } from './helpers.mjs'
+import { baselines, errorsFor, height, labels, marks, specFor, svgFor, texts } from './helpers.mjs'
 
 const spec = specFor('line')
 const r1 = (n) => Math.round(n * 10) / 10
@@ -108,10 +108,4 @@ test('validation names the key and the problem', () => {
   assert.match(errorsFor(spec({ x: ['a'], series: [] })).join('\n'), /data\.x: expected an array of 2 to 60 labels[\s\S]*data\.series: expected an array of 1 to 2 series/)
   assert.match(errorsFor(spec({ x: ['a', 'b'], series: [null, { name: 's', values: 3 }] })).join('\n'), /data\.series\[0\]: expected an object[\s\S]*values: expected an array of numbers/)
   assert.match(errorsFor(spec([])).join('\n'), /data: expected an object/)
-})
-
-stress('line', {
-  'line-name-collision.fail.json': /both shorten to/,
-  'line-too-many.fail.json': /data\.x: expected an array of 2 to 60 labels/,
-  'line-unit-too-wide.fail.json': /too wide for the axis/,
 })

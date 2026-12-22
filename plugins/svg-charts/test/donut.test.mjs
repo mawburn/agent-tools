@@ -1,7 +1,7 @@
-// Donut geometry, read back from the SVG and compared with values worked out by hand, plus the stress specs.
+// Donut geometry, read back from the SVG and compared with values worked out by hand.
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { baselines, errorsFor, height, labels, marks, specFor, stress, svgFor, texts } from './helpers.mjs'
+import { baselines, errorsFor, height, labels, marks, specFor, svgFor, texts } from './helpers.mjs'
 
 const spec = specFor('donut')
 const rows = (...values) => values.map((value, i) => ({ label: `row ${i}`, value }))
@@ -126,13 +126,4 @@ test('invalid data is refused by key', () => {
   assert.match(errors(rows(1, '2')), /data\[1\]\.value/)
   assert.match(errors([{ label: 'a', value: 1, colour: 'red' }, null]), /data\[0\]\.colour: unknown key[\s\S]*data\[1\]: expected an object/)
   assert.match(errors({}), /data: expected an array/)
-})
-
-stress('donut', {
-  'donut-label-collision.fail.json': /data\[1\]\.label and data\[0\]\.label: both shorten to/,
-  'donut-negative.fail.json': /data\[1\]\.value: expected a finite number above 0, received -3/,
-  'donut-too-many.fail.json': /data: expected an array of 2 to 4 rows, received an array of 5/,
-  'donut-total-too-wide.fail.json': /data: the total is too wide for the middle of the ring/,
-  'donut-unit-too-long.fail.json': /unit: too long for the middle of the ring/,
-  'donut-zero.fail.json': /data\[1\]\.value: expected a finite number above 0, received 0/,
 })

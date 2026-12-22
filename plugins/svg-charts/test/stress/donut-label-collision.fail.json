@@ -1,1 +1,0 @@
-{"type":"donut","source":"sample data","title":"Stress","data":[{"label":"Time spent waiting for the database server, replica A","value":1},{"label":"Time spent waiting for the database server, replica B","value":2}]}

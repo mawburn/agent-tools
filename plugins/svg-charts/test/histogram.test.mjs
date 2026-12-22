@@ -1,9 +1,9 @@
-// Histogram geometry, read back from the SVG and compared with values worked out by hand, plus the stress specs.
+// Histogram geometry, read back from the SVG and compared with values worked out by hand.
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import test from 'node:test'
-import { errorsFor, height, labels, marks, specFor, stress, svgFor, texts } from './helpers.mjs'
+import { errorsFor, height, labels, marks, specFor, svgFor, texts } from './helpers.mjs'
 
 const spec = specFor('histogram')
 const chart = (values, bins, extra) => svgFor(spec({ values, bins }, extra))
@@ -136,7 +136,6 @@ test('the example has the counts and median of the reference', () => {
   assert.deepEqual(counted(svg), [4, 12, 28, 51, 74, 66, 43, 22, 9, 3])
   assert.deepEqual(texts(svg, 'key'), ['median 46'])
   assert.deepEqual(bars(svg).map((b) => b.full), [false, false, false, true, true, true, false, false, false, false])
-  assert.equal(svg, readFileSync(join(import.meta.dirname, '../examples/histogram.svg'), 'utf8'))
   // The header ends below the callout label at 104, so the plot starts at 134.
   assert.equal(height(svg), 134 + 150 + 30 + 52)
 })
@@ -154,11 +153,4 @@ test('values that cannot be labelled are refused', () => {
   const errors = (values) => errorsFor(spec({ values })).join('\n')
   assert.match(errors([0.0001, 0.0002]), /too close together/)
   assert.match(errors([1e14, 1e14 + 1]), /differ by too little/)
-})
-
-stress('histogram', {
-  'histogram-one-value.fail.json': /data\.values: expected an array of 2 or more numbers, received an array of 1/,
-  'histogram-too-close.fail.json': /data\.values: the values are too close together to label the bins/,
-  'histogram-too-many-bins.fail.json': /data\.bins: expected a whole number from 1 to 30, received 31/,
-  'histogram-too-wide.fail.json': /data: the values are too wide for the axis/,
 })

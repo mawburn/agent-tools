@@ -2,7 +2,10 @@ name: svg-charts
 
 on:
   push:
-    paths: ['plugins/svg-charts/**', '.github/workflows/svg-charts.yml']
+    branches: [main]
+    paths: ['plugins/**', 'test/**', '.claude-plugin/**', 'package.json', '.github/workflows/svg-charts.yml']
+  pull_request:
+    paths: ['plugins/**', 'test/**', '.claude-plugin/**', 'package.json', '.github/workflows/svg-charts.yml']
   workflow_dispatch:
 
 permissions:
@@ -22,7 +25,7 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - run: node --test "plugins/svg-charts/test/*.test.mjs"
+      - run: node --test "test/*.test.mjs" "plugins/svg-charts/test/*.test.mjs"
       # Fonts differ between systems, so text is measured in a browser on each.
       - run: node plugins/svg-charts/tools/overlap.mjs
         if: ${{ !cancelled() }}

@@ -3,12 +3,12 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import test from 'node:test'
-import * as charts from '../skills/svg-charts/scripts/charts/index.mjs'
-import { render } from '../skills/svg-charts/scripts/lib/card.mjs'
-import { change, percent } from '../skills/svg-charts/scripts/lib/format.mjs'
-import { xLabels, yAxis } from '../skills/svg-charts/scripts/lib/plot.mjs'
-import { axis } from '../skills/svg-charts/scripts/lib/scale.mjs'
-import { createText, shorten } from '../skills/svg-charts/scripts/lib/text.mjs'
+import * as charts from '../plugin/skills/svg-charts/scripts/charts/index.mjs'
+import { render } from '../plugin/skills/svg-charts/scripts/lib/card.mjs'
+import { change, percent } from '../plugin/skills/svg-charts/scripts/lib/format.mjs'
+import { xLabels, yAxis } from '../plugin/skills/svg-charts/scripts/lib/plot.mjs'
+import { axis } from '../plugin/skills/svg-charts/scripts/lib/scale.mjs'
+import { createText, shorten } from '../plugin/skills/svg-charts/scripts/lib/text.mjs'
 import { baselines, errorsFor, height, marks, specFor, svgFor, texts } from './helpers.mjs'
 
 test('an axis has round steps and always contains the data and zero', () => {
@@ -120,6 +120,15 @@ test('a relative path with a space in its filename keeps the filename', () => {
   assert.doesNotMatch(shorten('and/or the values that lie between 1.5 and 2.5 or so', 'li', 200), /2\.5/)
 })
 
+test('paths that shorten to the same label get the advice for paths', () => {
+  const [a, b] = ['one', 'two'].map((name) => `src/features/battle/controllers/${name}/very/long/path/that/keeps/going/index.ts`)
+  const rows = [a, b, 'c', 'd', 'e', 'f'].map((label) => ({ label, values: [3, 2] }))
+  const tiles = [a, b, 'c'].map((label) => ({ label, from: 3, to: 2, better: 'down' }))
+  for (const [type, data] of [['bar', [a, b].map((label) => ({ label, value: 3 }))], ['paired', { series: ['before', 'after'], rows }], ['stats', tiles]]) {
+    assert.match(render({ type, title: 'T', source: 's', data }, charts).errors.join(), /near the start or the end/, type)
+  }
+})
+
 test('every type has an example that renders to its stored snapshot', () => {
   const examples = join(import.meta.dirname, '../examples')
   for (const type of Object.keys(charts)) {
@@ -132,6 +141,6 @@ test('every type has an example that renders to its stored snapshot', () => {
 })
 
 test('the example in SKILL.md renders', () => {
-  const skill = readFileSync(join(import.meta.dirname, '../skills/svg-charts/SKILL.md'), 'utf8')
+  const skill = readFileSync(join(import.meta.dirname, '../plugin/skills/svg-charts/SKILL.md'), 'utf8')
   svgFor(JSON.parse(skill.match(/```json\n([\s\S]*?)```/)[1]))
 })

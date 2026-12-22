@@ -7,9 +7,10 @@ import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSy
 import { tmpdir } from 'node:os'
 import { basename, join } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import * as charts from '../skills/svg-charts/scripts/charts/index.mjs'
-import { render } from '../skills/svg-charts/scripts/lib/card.mjs'
-import { DESCENT } from '../skills/svg-charts/scripts/lib/text.mjs'
+import * as charts from '../plugin/skills/svg-charts/scripts/charts/index.mjs'
+import { render } from '../plugin/skills/svg-charts/scripts/lib/card.mjs'
+import { stressSpec } from '../test/helpers.mjs'
+import { DESCENT } from '../plugin/skills/svg-charts/scripts/lib/text.mjs'
 
 const root = join(import.meta.dirname, '..')
 
@@ -49,21 +50,23 @@ function browse(browser, ...args) {
   }
 }
 
-function inputs(out) {
+async function inputs(out) {
   const given = process.argv.slice(2)
   if (given.length) return given
   const examples = readdirSync(join(root, 'examples'))
     .filter((name) => name.endsWith('.svg'))
     .map((name) => join(root, 'examples', name))
-  const stress = readdirSync(join(root, 'test/stress'))
-    .filter((name) => name.endsWith('.json') && !name.endsWith('.fail.json'))
-    .map((name) => {
-      const { svg, errors } = render(JSON.parse(readFileSync(join(root, 'test/stress', name), 'utf8')), charts)
-      if (errors) throw new Error(`${name} did not render:\n${errors.join('\n')}`)
-      const file = join(out, name.replace('.json', '.svg'))
+  const stress = []
+  for (const type of Object.keys(charts)) {
+    const { default: cases } = await import(`../test/stress/${type}.mjs`)
+    for (const [name, entry] of Object.entries(cases).filter(([, { fails }]) => !fails)) {
+      const { svg, errors } = render(stressSpec(type, name, entry), charts)
+      if (errors) throw new Error(`${type} ${name} did not render:\n${errors.join('\n')}`)
+      const file = join(out, `${type} ${name}.svg`)
       writeFileSync(file, svg)
-      return file
-    })
+      stress.push(file)
+    }
+  }
   return [...examples, ...stress]
 }
 
@@ -111,7 +114,7 @@ const image = (source, query) => `data:image/svg+xml;base64,${Buffer.from(source
 
 const browser = findBrowser()
 const out = mkdtempSync(join(tmpdir(), 'svg-charts-check-'))
-const files = inputs(out).map((path) => ({ name: basename(path), source: readFileSync(path, 'utf8') }))
+const files = (await inputs(out)).map((path) => ({ name: basename(path), source: readFileSync(path, 'utf8') }))
 
 const harness = join(out, 'measure.html')
 const data = JSON.stringify(files).replaceAll('<', '\\u003c')

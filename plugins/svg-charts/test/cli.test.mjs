@@ -7,7 +7,7 @@ import { basename, join } from 'node:path'
 import test, { after } from 'node:test'
 
 const root = join(import.meta.dirname, '..')
-const cli = join(root, 'skills/svg-charts/scripts/render.mjs')
+const cli = join(root, 'plugin/skills/svg-charts/scripts/render.mjs')
 const example = join(root, 'examples/bar.json')
 const dir = mkdtempSync(join(tmpdir(), 'svg-charts-test-'))
 after(() => rmSync(dir, { recursive: true, force: true }))

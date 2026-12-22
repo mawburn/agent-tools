@@ -3,10 +3,10 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import test from 'node:test'
-import { check } from '../skills/svg-charts/scripts/lib/card.mjs'
-import { number } from '../skills/svg-charts/scripts/lib/format.mjs'
-import { shorten, width, wrap } from '../skills/svg-charts/scripts/lib/text.mjs'
-import { COLORS } from '../skills/svg-charts/scripts/lib/theme.mjs'
+import { check } from '../plugin/skills/svg-charts/scripts/lib/card.mjs'
+import { number } from '../plugin/skills/svg-charts/scripts/lib/format.mjs'
+import { shorten, width, wrap } from '../plugin/skills/svg-charts/scripts/lib/text.mjs'
+import { COLORS } from '../plugin/skills/svg-charts/scripts/lib/theme.mjs'
 
 test('numbers have thousands separators, at most 3 decimals and are never a false zero', () => {
   const cases = [

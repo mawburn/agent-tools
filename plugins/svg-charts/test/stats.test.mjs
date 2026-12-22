@@ -1,7 +1,7 @@
-// Stat tile geometry, read back from the SVG and compared with values worked out by hand, plus the stress specs.
+// Stat tile geometry, read back from the SVG and compared with values worked out by hand.
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { baselines, errorsFor, height, labels, marks, specFor, stress, svgFor, texts } from './helpers.mjs'
+import { baselines, errorsFor, height, labels, marks, specFor, svgFor, texts } from './helpers.mjs'
 
 const spec = specFor('stats')
 const tile = (from, to, better = 'up', extra) => ({ label: 'x', from, to, better, ...extra })
@@ -109,12 +109,4 @@ test('what cannot be shown says which key to change', () => {
   assert.match(errors([tile(1, 1e15, 'up', { unit: 'requests' }), ...three.slice(1)]), /data\[0\]\.to: too wide for its tile/)
   assert.match(errors([tile(1e15, 1, 'up', { unit: 'requests per hour' }), ...three.slice(1)]), /data\[0\]\.from: too wide for its tile/)
   assert.match(errors([tile(0.000001, 1e9), ...three.slice(1)]), /data\[0\]: the change from "from" to "to" is too wide/)
-})
-
-stress('stats', {
-  'stats-label-collision.fail.json': /data\[0\]\.label and data\[1\]\.label: both shorten to/,
-  'stats-negative.fail.json': /data\[0\]\.from: expected a finite number, 0 or more, received -1/,
-  'stats-shared-unit.fail.json': /unit: .*set unit on each tile/,
-  'stats-too-many.fail.json': /data: expected an array of 1 to 3 tiles, received an array of 4/,
-  'stats-too-wide.fail.json': /data\[0\]\.to: too wide for its tile/,
 })

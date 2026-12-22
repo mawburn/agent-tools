@@ -1,7 +1,7 @@
-// Bar geometry, read back from the SVG and compared with values worked out by hand, plus the stress specs.
+// Bar geometry, read back from the SVG and compared with values worked out by hand.
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { baselines, errorsFor, height, marks, specFor, stress, svgFor, texts } from './helpers.mjs'
+import { baselines, errorsFor, height, marks, specFor, svgFor, texts } from './helpers.mjs'
 
 const spec = specFor('bar')
 const rows = (...values) => values.map((value, i) => ({ label: `row ${i}`, value }))
@@ -146,11 +146,4 @@ test('a callout label that is prose wraps, even when it ends in a path', () => {
   const svg = svgFor(spec(rows(1), { callout: { value: '1', label: 'changes made over the whole of the past month to ui/hud.ts' } }))
   const lines = texts(svg, 'lab').slice(0, 2)
   assert.equal(lines.join(' '), 'changes made over the whole of the past month to ui/hud.ts')
-})
-
-stress('bar', {
-  'bar-label-collision.fail.json': /data\[0\]\.label and data\[1\]\.label: both shorten to/,
-  'bar-title-too-long.fail.json': /title: too long to fit in 3 lines/,
-  'bar-too-many.fail.json': /data: expected an array of 1 to 20 rows, received an array of 21/,
-  'bar-value-too-wide.fail.json': /data: the values are too wide/,
 })

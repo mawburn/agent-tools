@@ -4,6 +4,6 @@
   "description": "Tools that coding agents run",
   "license": "MIT",
   "pi": {
-    "skills": ["./plugins/*/skills"]
+    "skills": ["./plugins/*/plugin/skills"]
   }
 }

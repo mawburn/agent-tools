@@ -1,12 +1,7 @@
 // Shared by the chart tests: render a spec and read its marks back from the SVG.
 import assert from 'node:assert/strict'
-import { readdirSync, readFileSync } from 'node:fs'
-import { join } from 'node:path'
-import test from 'node:test'
-import * as charts from '../skills/svg-charts/scripts/charts/index.mjs'
-import { render } from '../skills/svg-charts/scripts/lib/card.mjs'
-
-const stressDir = join(import.meta.dirname, 'stress')
+import * as charts from '../plugin/skills/svg-charts/scripts/charts/index.mjs'
+import { render } from '../plugin/skills/svg-charts/scripts/lib/card.mjs'
 
 // A spec builder for one type: spec(data, extra keys).
 export const specFor = (type) => (data, extra) => ({ type, title: 'T', source: 'sample data', data, ...extra })
@@ -29,19 +24,5 @@ export const texts = (svg, style) => labels(svg, style).map((label) => label.val
 export const baselines = (svg, style) => labels(svg, style).map((label) => Number(label.y))
 export const height = (svg) => Number(svg.match(/viewBox="0 0 720 ([\d.]+)"/)[1])
 
-// Every test/stress/<type>-*.json must render, or fail as `failures` says when it is named *.fail.json.
-export function stress(type, failures = {}) {
-  const names = readdirSync(stressDir).filter((file) => file.startsWith(`${type}-`))
-  assert.deepEqual(names.filter((name) => name.endsWith('.fail.json')), Object.keys(failures).sort())
-  for (const name of names) {
-    test(`stress: ${name}`, () => {
-      const { svg, errors } = render(JSON.parse(readFileSync(join(stressDir, name), 'utf8')), charts)
-      if (name.endsWith('.fail.json')) {
-        assert.equal(svg, undefined)
-        assert.match(errors.join('\n'), failures[name])
-      } else {
-        assert.equal(errors, undefined)
-      }
-    })
-  }
-}
+// The whole spec of a case in test/stress/<type>.mjs, which leaves out what does not matter to it.
+export const stressSpec = (type, name, { fails, ...spec }) => ({ type, title: name, source: 'sample data', ...spec })

@@ -6,10 +6,10 @@ license: MIT
 
 # svg-charts
 
-Write a JSON spec, run the renderer, and get a self-contained SVG that follows the viewer's light or dark theme. Needs Node 22 or later.
+Write a JSON spec, run the renderer, and get a self-contained SVG that follows the viewer's light or dark theme. Needs Node 22.18 or later. An older one fails with `Unknown file extension ".mts"` or `Cannot use import statement outside a module`.
 
 ```sh
-node "${CLAUDE_SKILL_DIR}/scripts/render.mjs" chart.json -o chart.svg
+node "${CLAUDE_SKILL_DIR}/scripts/render.mts" chart.json -o chart.svg
 ```
 
 If your agent does not fill in `${CLAUDE_SKILL_DIR}`, use the folder that contains this file.

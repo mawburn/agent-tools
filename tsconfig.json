@@ -1,0 +1,15 @@
+{
+  // Node runs the .mts files as they are, so only syntax that it can strip is allowed.
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "target": "ES2024",
+    "module": "NodeNext",
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "types": ["node"],
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true
+  },
+  "include": ["plugins/**/*.mts", "test/**/*.mts"]
+}

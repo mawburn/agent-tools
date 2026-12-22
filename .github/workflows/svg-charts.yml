@@ -3,9 +3,9 @@ name: svg-charts
 on:
   push:
     branches: [main]
-    paths: ['plugins/**', 'test/**', '.claude-plugin/**', 'package.json', '.github/workflows/svg-charts.yml']
+    paths: ['plugins/**', 'test/**', '.claude-plugin/**', 'package*.json', 'tsconfig.json', '.github/workflows/svg-charts.yml']
   pull_request:
-    paths: ['plugins/**', 'test/**', '.claude-plugin/**', 'package.json', '.github/workflows/svg-charts.yml']
+    paths: ['plugins/**', 'test/**', '.claude-plugin/**', 'package*.json', 'tsconfig.json', '.github/workflows/svg-charts.yml']
   workflow_dispatch:
 
 permissions:
@@ -24,10 +24,12 @@ jobs:
       # The oldest version the tool supports.
       - uses: actions/setup-node@v7
         with:
-          node-version: 22
-      - run: node --test "test/*.test.mjs" "plugins/svg-charts/test/*.test.mjs"
+          node-version: 22.18.0
+      - run: node --test "test/*.test.mts" "plugins/svg-charts/test/*.test.mts"
+      - run: npm ci && npm run typecheck
+        if: ${{ !cancelled() }}
       # Fonts differ between systems, so text is measured in a browser on each.
-      - run: node plugins/svg-charts/tools/overlap.mjs
+      - run: node plugins/svg-charts/tools/overlap.mts
         if: ${{ !cancelled() }}
         env:
           TMPDIR: ${{ runner.temp }}

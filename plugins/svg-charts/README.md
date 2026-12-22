@@ -2,10 +2,10 @@
 
 A small JSON spec in, a readable SVG chart out. Charts follow the viewer's light or dark theme and need no browser or packages to make. A spec that is wrong or cannot fit fails with a clear message.
 
-Ask your agent for a chart, or run it yourself with Node 22 or later:
+Ask your agent for a chart, or run it yourself with Node 22.18 or later:
 
 ```sh
-node plugin/skills/svg-charts/scripts/render.mjs examples/bar.json -o chart.svg
+node plugin/skills/svg-charts/scripts/render.mts examples/bar.json -o chart.svg
 ```
 
 [SKILL.md](plugin/skills/svg-charts/SKILL.md) describes the spec, and [examples/](examples) has one per chart.
@@ -25,14 +25,17 @@ Flow diagrams, other themes, PNG output, SVGs pasted inline into HTML, histogram
 
 ## Development
 
-Run these from this folder:
+The code is TypeScript that Node runs as it is, without a build. Use only syntax that Node can strip: no enums, namespaces or parameter properties.
+
+Run these from this folder, after `npm install` for the type check:
 
 ```sh
-node --test "test/*.test.mjs"
-node tools/overlap.mjs
+npm run typecheck
+node --test "test/*.test.mts"
+node tools/overlap.mts
 ```
 
-The second command measures the text of every example and stress chart in Chrome or Edge, and writes a page of screenshots to look at.
+The last command measures the text of every example and stress chart in Chrome or Edge, and writes a page of screenshots to look at.
 
 - After changing how a chart is drawn, render its example again. The tests compare the examples byte for byte. Look at it in both light and dark.
 - The skill folder must work when copied alone, so nothing in it refers to a file outside it.

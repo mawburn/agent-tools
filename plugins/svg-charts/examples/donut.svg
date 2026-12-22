@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 386" width="720" role="img">
+<title>Code and art are three quarters of the build</title><desc>Code 412 KB (42%), Art 296 KB (31%), Data 188 KB (19%), Audio 74 KB (8%), total 970 KB</desc>
+<style>
+svg:root{--bg:#0a1710;--bg2:#050d08;--out:#020503;--ink:#f4fbf1;--ink2:#c3d6c0;--ink3:#86a085;--line:rgb(244 251 241/.18);--hair:rgb(244 251 241/.08);--mint:#9cf0a4;--gold:#f5d76e;--sky:#5cc8ff;--purple:#b57bff;--pale:#e9f5c0}
+@media (prefers-color-scheme:light){svg:root{--bg:#f6faf3;--bg2:#e8f0e3;--out:#d9e3d3;--ink:#0f1f15;--ink2:#46584a;--ink3:#657868;--line:rgb(15 31 21/.16);--hair:rgb(15 31 21/.07);--mint:#17803f;--gold:#8a6800;--sky:#1a6fae;--purple:#6a2fd0;--pale:#2b3a30}}
+text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums;fill:var(--ink)}
+.kick{font-family:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,monospace;font-size:11px;font-weight:600;letter-spacing:0.12em;fill:var(--ink2)}
+.title{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-size:23px;font-weight:600;letter-spacing:-0.01em;fill:var(--ink)}
+.sub{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13.5px;font-weight:400;letter-spacing:0em;fill:var(--ink2)}
+.lab{font-family:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,monospace;font-size:11px;font-weight:400;letter-spacing:0em;fill:var(--ink2)}
+.li{font-family:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,monospace;font-size:12.5px;font-weight:400;letter-spacing:0em;fill:var(--ink)}
+.num{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-size:15px;font-weight:600;letter-spacing:0em;fill:var(--ink)}
+.call{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-size:36px;font-weight:600;letter-spacing:-0.02em;fill:var(--ink)}
+.big{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-size:38px;font-weight:600;letter-spacing:-0.02em;fill:var(--ink)}
+.row{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:12.5px;font-weight:400;letter-spacing:0em;fill:var(--ink)}
+.key{font-family:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,monospace;font-size:11px;font-weight:400;letter-spacing:0em;fill:var(--ink)}
+.pill{font-family:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,monospace;font-size:12px;font-weight:600;letter-spacing:0em;fill:var(--ink)}
+.seg{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:12.5px;font-weight:600;letter-spacing:0em;fill:var(--bg)}
+.s0{stop-color:var(--bg)}.s1{stop-color:var(--bg2)}.callout{fill:var(--purple)}
+.card{fill:url(#card);stroke:var(--line)}.hair{stroke:var(--line);fill:none}.track{fill:var(--hair)}
+@media (min-width:760px){svg:root{position:absolute;inset:0;margin:auto;background:var(--out)}}
+.zl{display:none;cursor:zoom-in}.zl0{display:inline}.zl4{cursor:zoom-out}.zt{scroll-margin:50vh 50vw}svg:root:has(#z1:target){width:1080px;height:579px;inset:0 0 auto;margin:max(0px,calc((100vh - 579px)/2)) auto 0}svg:root:has(#z1:target) .zl0{display:none}svg:root:has(#z1:target) .zl1{display:inline}svg:root:has(#z2:target){width:1440px;height:772px;inset:0 0 auto;margin:max(0px,calc((100vh - 772px)/2)) auto 0}svg:root:has(#z2:target) .zl0{display:none}svg:root:has(#z2:target) .zl2{display:inline}svg:root:has(#z3:target){width:2160px;height:1158px;inset:0 0 auto;margin:max(0px,calc((100vh - 1158px)/2)) auto 0}svg:root:has(#z3:target) .zl0{display:none}svg:root:has(#z3:target) .zl3{display:inline}svg:root:has(#z4:target){width:2880px;height:1544px;inset:0 0 auto;margin:max(0px,calc((100vh - 1544px)/2)) auto 0}svg:root:has(#z4:target) .zl0{display:none}svg:root:has(#z4:target) .zl4{display:inline}</style>
+<defs><linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="s0"/><stop offset="1" class="s1"/></linearGradient></defs>
+<rect class="card" x=".5" y=".5" width="719" height="385" rx="16"/>
+<text class="kick" x="28" y="52" data-max="664">DONUT · PARTS OF A WHOLE</text>
+<text class="title" x="28" y="82" data-max="664">Code and art are three quarters of the build</text>
+<text class="sub" x="28" y="104" data-max="664">dist/ by kind, gzipped</text>
+
+<circle class="ring" cx="170" cy="232" r="74" fill="none" style="stroke:var(--hair)" stroke-width="20"/>
+<path d="M171,158.01 A74 74 0 0 1 204.59,297.42" fill="none" style="stroke:var(--mint)" stroke-width="20"/>
+<path d="M202.81,298.33 A74 74 0 0 1 96.72,242.31" fill="none" style="stroke:var(--purple)" stroke-width="20"/>
+<path d="M96.47,240.33 A74 74 0 0 1 134.99,166.81" fill="none" style="stroke:var(--gold)" stroke-width="20"/>
+<path d="M136.76,165.88 A74 74 0 0 1 169,158.01" fill="none" style="stroke:var(--sky)" stroke-width="20"/>
+<text class="big" x="170" y="240" text-anchor="middle" data-max="114">970</text>
+<text class="lab" x="170" y="260" text-anchor="middle" data-max="104">KB total</text>
+<circle cx="327" cy="175" r="5" style="fill:var(--mint)"/><text class="li" x="342" y="179" data-max="50">Code</text><rect class="track" x="406" y="171" width="120" height="8" rx="4"/><rect x="406" y="171" width="120" height="8" rx="4" style="fill:var(--mint)"/><text class="num" x="628" y="180" text-anchor="end" data-max="63">412 KB</text><text class="lab" x="692" y="179" text-anchor="end" data-max="21">42%</text>
+<circle cx="327" cy="213" r="5" style="fill:var(--purple)"/><text class="li" x="342" y="217" data-max="50">Art</text><rect class="track" x="406" y="209" width="120" height="8" rx="4"/><rect x="406" y="209" width="86.2" height="8" rx="4" style="fill:var(--purple)"/><text class="num" x="628" y="218" text-anchor="end" data-max="63">296 KB</text><text class="lab" x="692" y="217" text-anchor="end" data-max="21">31%</text>
+<circle cx="327" cy="251" r="5" style="fill:var(--gold)"/><text class="li" x="342" y="255" data-max="50">Data</text><rect class="track" x="406" y="247" width="120" height="8" rx="4"/><rect x="406" y="247" width="54.8" height="8" rx="4" style="fill:var(--gold)"/><text class="num" x="628" y="256" text-anchor="end" data-max="63">188 KB</text><text class="lab" x="692" y="255" text-anchor="end" data-max="21">19%</text>
+<circle cx="327" cy="289" r="5" style="fill:var(--sky)"/><text class="li" x="342" y="293" data-max="50">Audio</text><rect class="track" x="406" y="285" width="120" height="8" rx="4"/><rect x="406" y="285" width="21.6" height="8" rx="4" style="fill:var(--sky)"/><text class="num" x="628" y="294" text-anchor="end" data-max="63">74 KB</text><text class="lab" x="692" y="293" text-anchor="end" data-max="21">8%</text>
+<path class="hair" d="M28 339.5H692"/>
+<text class="lab" x="28" y="364" data-max="664">sample data · npm run build</text>
+<rect class="zt" id="z1" x="360" y="193" width="1" height="1" fill="none"/><rect class="zt" id="z2" x="360" y="193" width="1" height="1" fill="none"/><rect class="zt" id="z3" x="360" y="193" width="1" height="1" fill="none"/><rect class="zt" id="z4" x="360" y="193" width="1" height="1" fill="none"/><a href="#z1" class="zl zl0"><rect width="100%" height="100%" fill="#000" fill-opacity="0"/></a><a href="#z2" class="zl zl1"><rect width="100%" height="100%" fill="#000" fill-opacity="0"/></a><a href="#z3" class="zl zl2"><rect width="100%" height="100%" fill="#000" fill-opacity="0"/></a><a href="#z4" class="zl zl3"><rect width="100%" height="100%" fill="#000" fill-opacity="0"/></a><a href="#" class="zl zl4"><rect width="100%" height="100%" fill="#000" fill-opacity="0"/></a>
+</svg>

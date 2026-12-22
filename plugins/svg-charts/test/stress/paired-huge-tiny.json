@@ -1,0 +1,27 @@
+{
+  "type": "paired",
+  "title": "huge-tiny",
+  "source": "sample data",
+  "data": {
+    "series": [
+      "before",
+      "after"
+    ],
+    "rows": [
+      {
+        "label": "huge",
+        "values": [
+          9000000000,
+          8000000000
+        ]
+      },
+      {
+        "label": "tiny",
+        "values": [
+          0.00001,
+          1
+        ]
+      }
+    ]
+  }
+}

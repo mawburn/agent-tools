@@ -1,0 +1,108 @@
+{
+  "type": "dumbbell",
+  "title": "Stress max-rows",
+  "source": "sample data",
+  "unit": "ms",
+  "data": [
+    {
+      "label": "Screen 1",
+      "before": 1200,
+      "after": 300
+    },
+    {
+      "label": "Screen 2",
+      "before": 240,
+      "after": 1080
+    },
+    {
+      "label": "Screen 3",
+      "before": 1140,
+      "after": 350
+    },
+    {
+      "label": "Screen 4",
+      "before": 320,
+      "after": 1040
+    },
+    {
+      "label": "Screen 5",
+      "before": 1080,
+      "after": 400
+    },
+    {
+      "label": "Screen 6",
+      "before": 400,
+      "after": 1000
+    },
+    {
+      "label": "Screen 7",
+      "before": 1020,
+      "after": 450
+    },
+    {
+      "label": "Screen 8",
+      "before": 480,
+      "after": 960
+    },
+    {
+      "label": "Screen 9",
+      "before": 960,
+      "after": 500
+    },
+    {
+      "label": "Screen 10",
+      "before": 560,
+      "after": 920
+    },
+    {
+      "label": "Screen 11",
+      "before": 900,
+      "after": 550
+    },
+    {
+      "label": "Screen 12",
+      "before": 640,
+      "after": 880
+    },
+    {
+      "label": "Screen 13",
+      "before": 840,
+      "after": 600
+    },
+    {
+      "label": "Screen 14",
+      "before": 720,
+      "after": 840
+    },
+    {
+      "label": "Screen 15",
+      "before": 780,
+      "after": 650
+    },
+    {
+      "label": "Screen 16",
+      "before": 800,
+      "after": 800
+    },
+    {
+      "label": "Screen 17",
+      "before": 720,
+      "after": 700
+    },
+    {
+      "label": "Screen 18",
+      "before": 880,
+      "after": 760
+    },
+    {
+      "label": "Screen 19",
+      "before": 660,
+      "after": 750
+    },
+    {
+      "label": "Screen 20",
+      "before": 960,
+      "after": 720
+    }
+  ]
+}

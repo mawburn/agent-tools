@@ -1,0 +1,28 @@
+{
+  "type": "bar",
+  "title": "Too many rows",
+  "source": "sample data",
+  "data": [
+    { "label": "row 0", "value": 0 },
+    { "label": "row 1", "value": 1 },
+    { "label": "row 2", "value": 2 },
+    { "label": "row 3", "value": 3 },
+    { "label": "row 4", "value": 4 },
+    { "label": "row 5", "value": 5 },
+    { "label": "row 6", "value": 6 },
+    { "label": "row 7", "value": 7 },
+    { "label": "row 8", "value": 8 },
+    { "label": "row 9", "value": 9 },
+    { "label": "row 10", "value": 10 },
+    { "label": "row 11", "value": 11 },
+    { "label": "row 12", "value": 12 },
+    { "label": "row 13", "value": 13 },
+    { "label": "row 14", "value": 14 },
+    { "label": "row 15", "value": 15 },
+    { "label": "row 16", "value": 16 },
+    { "label": "row 17", "value": 17 },
+    { "label": "row 18", "value": 18 },
+    { "label": "row 19", "value": 19 },
+    { "label": "row 20", "value": 20 }
+  ]
+}

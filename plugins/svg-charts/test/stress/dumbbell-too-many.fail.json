@@ -1,0 +1,112 @@
+{
+  "type": "dumbbell",
+  "title": "Stress too-many.fail",
+  "source": "sample data",
+  "data": [
+    {
+      "label": "r0",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r1",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r2",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r3",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r4",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r5",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r6",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r7",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r8",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r9",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r10",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r11",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r12",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r13",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r14",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r15",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r16",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r17",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r18",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r19",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "label": "r20",
+      "before": 1,
+      "after": 2
+    }
+  ]
+}

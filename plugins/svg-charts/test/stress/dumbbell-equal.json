@@ -1,0 +1,23 @@
+{
+  "type": "dumbbell",
+  "title": "Stress equal",
+  "source": "sample data",
+  "unit": "%",
+  "data": [
+    {
+      "label": "a",
+      "before": 100,
+      "after": 100
+    },
+    {
+      "label": "b",
+      "before": 100,
+      "after": 100
+    },
+    {
+      "label": "c",
+      "before": 100,
+      "after": 100
+    }
+  ]
+}

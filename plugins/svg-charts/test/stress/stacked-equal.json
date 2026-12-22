@@ -1,0 +1,36 @@
+{
+  "type": "stacked",
+  "title": "Every part equal",
+  "source": "sample data",
+  "data": {
+    "series": [
+      "passed",
+      "failed",
+      "skipped",
+      "timed out",
+      "cancelled"
+    ],
+    "rows": [
+      {
+        "label": "row 1",
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "label": "row 2",
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+ "type": "stacked",
+ "title": "One row with one part at zero",
+ "source": "sample data",
+ "data": {
+  "series": [
+   "yes",
+   "no"
+  ],
+  "rows": [
+   {
+    "label": "All",
+    "values": [
+     1,
+     0
+    ]
+   }
+  ]
+ }
+}

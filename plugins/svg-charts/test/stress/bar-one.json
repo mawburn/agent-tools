@@ -1,0 +1,8 @@
+{
+  "type": "bar",
+  "title": "One row and nothing optional",
+  "source": "sample data",
+  "data": [
+    { "label": "only", "value": 5 }
+  ]
+}

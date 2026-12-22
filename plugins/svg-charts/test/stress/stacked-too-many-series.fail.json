@@ -1,0 +1,28 @@
+{
+  "type": "stacked",
+  "title": "T",
+  "source": "sample data",
+  "data": {
+    "series": [
+      "passed",
+      "failed",
+      "skipped",
+      "timed out",
+      "flaky",
+      "cancelled"
+    ],
+    "rows": [
+      {
+        "label": "row 1",
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  }
+}

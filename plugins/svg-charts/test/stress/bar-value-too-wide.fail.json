@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "A value too wide to print",
+  "source": "sample data",
+  "data": [
+    {
+      "label": "enormous",
+      "value": 5
+    }
+  ],
+  "unit": "requests per second per connected client, averaged over the whole of the run"
+}

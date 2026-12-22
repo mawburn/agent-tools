@@ -1,0 +1,11 @@
+{
+  "type": "histogram",
+  "title": "Histogram two",
+  "source": "sample data",
+  "data": {
+    "values": [
+      3,
+      8
+    ]
+  }
+}

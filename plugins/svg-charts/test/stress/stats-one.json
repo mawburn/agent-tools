@@ -1,0 +1,13 @@
+{
+  "type": "stats",
+  "title": "T",
+  "source": "sample data",
+  "data": [
+    {
+      "label": "Deaths per battle",
+      "from": 2.4,
+      "to": 1.6,
+      "better": "down"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "dumbbell",
+  "title": "A very long title about how every screen in the application now opens much faster than before",
+  "source": "sample data · npm run preview -- --loads 20 --throttle 4x --profile cold-cache --report full",
+  "subtitle": "A long subtitle that describes what was measured, on which machine, how many times, and which percentile was taken from the runs",
+  "kicker": "before and after",
+  "unit": "milliseconds",
+  "callout": {
+    "value": "−51%",
+    "label": "the title screen, which was the slowest of all"
+  },
+  "data": [
+    {
+      "label": "Time to first frame on the very long settings screen with every panel open",
+      "before": 1530,
+      "after": 890
+    },
+    {
+      "label": "src/components/dashboard/widgets/revenue/RevenueBreakdownChart.tsx",
+      "before": 1240,
+      "after": 610
+    }
+  ]
+}

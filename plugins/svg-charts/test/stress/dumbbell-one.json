@@ -1,0 +1,12 @@
+{
+  "type": "dumbbell",
+  "title": "Stress one",
+  "source": "sample data",
+  "data": [
+    {
+      "label": "Only row",
+      "before": 5,
+      "after": 9
+    }
+  ]
+}

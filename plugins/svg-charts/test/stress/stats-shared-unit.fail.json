@@ -1,0 +1,14 @@
+{
+  "type": "stats",
+  "title": "T",
+  "source": "sample data",
+  "unit": "ms",
+  "data": [
+    {
+      "label": "A",
+      "from": 1,
+      "to": 2,
+      "better": "up"
+    }
+  ]
+}

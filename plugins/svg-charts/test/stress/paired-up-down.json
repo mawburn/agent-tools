@@ -1,0 +1,41 @@
+{
+  "type": "paired",
+  "title": "up-down",
+  "source": "sample data",
+  "data": {
+    "series": [
+      "old version",
+      "new version"
+    ],
+    "rows": [
+      {
+        "label": "up",
+        "values": [
+          2,
+          9
+        ]
+      },
+      {
+        "label": "down",
+        "values": [
+          9,
+          2
+        ]
+      },
+      {
+        "label": "barely",
+        "values": [
+          100,
+          0.001
+        ]
+      },
+      {
+        "label": "same",
+        "values": [
+          5,
+          5
+        ]
+      }
+    ]
+  }
+}

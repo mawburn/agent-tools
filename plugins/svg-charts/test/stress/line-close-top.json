@@ -1,0 +1,30 @@
+{
+  "type": "line",
+  "title": "Battle length by stage",
+  "source": "sample data",
+  "data": {
+    "x": [
+      "1",
+      "2",
+      "3"
+    ],
+    "series": [
+      {
+        "name": "main",
+        "values": [
+          10,
+          80,
+          100
+        ]
+      },
+      {
+        "name": "branch",
+        "values": [
+          20,
+          60,
+          99.5
+        ]
+      }
+    ]
+  }
+}

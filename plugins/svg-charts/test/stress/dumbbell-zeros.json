@@ -1,0 +1,17 @@
+{
+  "type": "dumbbell",
+  "title": "Stress zeros",
+  "source": "sample data",
+  "data": [
+    {
+      "label": "a",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "label": "b",
+      "before": 0,
+      "after": 0
+    }
+  ]
+}

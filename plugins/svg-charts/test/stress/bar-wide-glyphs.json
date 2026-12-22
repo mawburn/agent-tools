@@ -1,0 +1,14 @@
+{
+  "type": "bar",
+  "kicker": "WWWWWWWWWWWWWWWWWW",
+  "title": "WWW MMMMMMM WWWWWWWWW MMMMMMMM WWW",
+  "subtitle": "@@@@@@@@@@@@ %%%%%%%%%%%% mmmmmmmmmmmm WWWWWWWWWWWW",
+  "source": "012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789",
+  "callout": {"value":"WWWW","label":"WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"},
+  "unit": "MW",
+  "data": [
+    { "label": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW", "value": 4444444444 },
+    { "label": "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@", "value": 888888888 },
+    { "label": "MMMM", "value": 1 }
+  ]
+}

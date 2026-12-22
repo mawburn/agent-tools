@@ -1,0 +1,22 @@
+{
+  "type": "dumbbell",
+  "title": "Stress huge-tiny",
+  "source": "sample data",
+  "data": [
+    {
+      "label": "huge",
+      "before": 2500000000,
+      "after": 4000000000
+    },
+    {
+      "label": "tiny",
+      "before": 0.0001,
+      "after": 0.0002
+    },
+    {
+      "label": "small",
+      "before": 1,
+      "after": 3000000
+    }
+  ]
+}

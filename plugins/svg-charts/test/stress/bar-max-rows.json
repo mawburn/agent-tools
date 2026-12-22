@@ -1,0 +1,30 @@
+{
+  "type": "bar",
+  "title": "Twenty rows, the most a bar chart takes",
+  "source": "sample data",
+  "subtitle": "Response time per endpoint",
+  "unit": "ms",
+  "callout": {"value":"2,000 ms","label":"slowest endpoint"},
+  "data": [
+    { "label": "/api/v1/endpoint-1", "value": 100 },
+    { "label": "/api/v1/endpoint-2", "value": 200 },
+    { "label": "/api/v1/endpoint-3", "value": 300 },
+    { "label": "/api/v1/endpoint-4", "value": 400 },
+    { "label": "/api/v1/endpoint-5", "value": 500 },
+    { "label": "/api/v1/endpoint-6", "value": 600 },
+    { "label": "/api/v1/endpoint-7", "value": 700 },
+    { "label": "/api/v1/endpoint-8", "value": 800 },
+    { "label": "/api/v1/endpoint-9", "value": 900 },
+    { "label": "/api/v1/endpoint-10", "value": 1000 },
+    { "label": "/api/v1/endpoint-11", "value": 1100 },
+    { "label": "/api/v1/endpoint-12", "value": 1200 },
+    { "label": "/api/v1/endpoint-13", "value": 1300 },
+    { "label": "/api/v1/endpoint-14", "value": 1400 },
+    { "label": "/api/v1/endpoint-15", "value": 1500 },
+    { "label": "/api/v1/endpoint-16", "value": 1600 },
+    { "label": "/api/v1/endpoint-17", "value": 1700 },
+    { "label": "/api/v1/endpoint-18", "value": 1800 },
+    { "label": "/api/v1/endpoint-19", "value": 1900 },
+    { "label": "/api/v1/endpoint-20", "value": 2000 }
+  ]
+}

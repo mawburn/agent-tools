@@ -1,0 +1,12 @@
+{
+  "type": "dumbbell",
+  "title": "Stress negative.fail",
+  "source": "sample data",
+  "data": [
+    {
+      "label": "a",
+      "before": -1,
+      "after": 2
+    }
+  ]
+}

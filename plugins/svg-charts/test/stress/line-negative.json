@@ -1,0 +1,34 @@
+{
+  "type": "line",
+  "title": "Battle length by stage",
+  "source": "sample data",
+  "unit": "°C",
+  "data": {
+    "x": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "series": [
+      {
+        "name": "main",
+        "values": [
+          -5,
+          -12,
+          -30,
+          -28
+        ]
+      },
+      {
+        "name": "branch",
+        "values": [
+          -2,
+          -20,
+          -15,
+          -40
+        ]
+      }
+    ]
+  }
+}

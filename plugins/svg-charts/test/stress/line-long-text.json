@@ -1,0 +1,36 @@
+{
+  "type": "line",
+  "title": "A very long title about how battles stay short even as the stages get much harder for every bot run",
+  "source": "sample data",
+  "unit": "ms",
+  "subtitle": "An equally long subtitle describing what was measured, how it was measured, on which machine, with which seeds, and why anyone should care about any of it at all",
+  "callout": {
+    "value": "−16 s",
+    "label": "shorter at stage 10"
+  },
+  "data": {
+    "x": [
+      "an extremely long label for the very first point on the axis",
+      "a second extremely long label that goes on and on",
+      "the last one is also far too long to be shown completely"
+    ],
+    "series": [
+      {
+        "name": "the main branch before any of these changes were made",
+        "values": [
+          100,
+          2000,
+          1500
+        ]
+      },
+      {
+        "name": "src/features/battle/simulation/very-long-branch-name.ts",
+        "values": [
+          300,
+          1200,
+          1490
+        ]
+      }
+    ]
+  }
+}

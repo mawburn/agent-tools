@@ -1,0 +1,56 @@
+{
+  "type": "paired",
+  "title": "stacked-values",
+  "source": "sample data",
+  "unit": "ms",
+  "data": {
+    "series": [
+      "before",
+      "after"
+    ],
+    "rows": [
+      {
+        "label": "stage 1",
+        "values": [
+          12345,
+          9876
+        ]
+      },
+      {
+        "label": "stage 2",
+        "values": [
+          12445,
+          10776
+        ]
+      },
+      {
+        "label": "stage 3",
+        "values": [
+          12545,
+          11676
+        ]
+      },
+      {
+        "label": "stage 4",
+        "values": [
+          12645,
+          12576
+        ]
+      },
+      {
+        "label": "stage 5",
+        "values": [
+          12745,
+          13476
+        ]
+      },
+      {
+        "label": "stage 6",
+        "values": [
+          12845,
+          14376
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "paired",
+  "title": "series-collision.fail",
+  "source": "sample data",
+  "data": {
+    "series": [
+      "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx one",
+      "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx two"
+    ],
+    "rows": [
+      {
+        "label": "a",
+        "values": [
+          1,
+          2
+        ]
+      }
+    ]
+  }
+}

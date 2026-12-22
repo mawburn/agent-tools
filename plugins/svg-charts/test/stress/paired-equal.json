@@ -1,0 +1,41 @@
+{
+  "type": "paired",
+  "title": "equal",
+  "source": "sample data",
+  "data": {
+    "series": [
+      "before",
+      "after"
+    ],
+    "rows": [
+      {
+        "label": "row 1",
+        "values": [
+          7,
+          7
+        ]
+      },
+      {
+        "label": "row 2",
+        "values": [
+          7,
+          7
+        ]
+      },
+      {
+        "label": "row 3",
+        "values": [
+          7,
+          7
+        ]
+      },
+      {
+        "label": "row 4",
+        "values": [
+          7,
+          7
+        ]
+      }
+    ]
+  }
+}

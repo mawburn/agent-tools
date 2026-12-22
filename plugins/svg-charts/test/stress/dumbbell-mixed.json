@@ -1,0 +1,68 @@
+{
+  "type": "dumbbell",
+  "title": "Stress mixed",
+  "source": "sample data",
+  "unit": "ms",
+  "data": [
+    {
+      "label": "Faster",
+      "before": 900,
+      "after": 300
+    },
+    {
+      "label": "Slower",
+      "before": 300,
+      "after": 900
+    },
+    {
+      "label": "Same",
+      "before": 500,
+      "after": 500
+    },
+    {
+      "label": "Nearly same",
+      "before": 500,
+      "after": 501
+    },
+    {
+      "label": "Tiny rise",
+      "before": 1000,
+      "after": 1001
+    },
+    {
+      "label": "Tiny fall",
+      "before": 1000,
+      "after": 999
+    },
+    {
+      "label": "From zero",
+      "before": 0,
+      "after": 5
+    },
+    {
+      "label": "To zero",
+      "before": 800,
+      "after": 0
+    },
+    {
+      "label": "Both zero",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "label": "Almost gone",
+      "before": 1000,
+      "after": 2
+    },
+    {
+      "label": "Tenfold",
+      "before": 90,
+      "after": 900
+    },
+    {
+      "label": "Close",
+      "before": 600,
+      "after": 620
+    }
+  ]
+}

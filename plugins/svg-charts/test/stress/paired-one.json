@@ -1,0 +1,20 @@
+{
+  "type": "paired",
+  "title": "one",
+  "source": "sample data",
+  "data": {
+    "series": [
+      "before",
+      "after"
+    ],
+    "rows": [
+      {
+        "label": "only",
+        "values": [
+          5,
+          3
+        ]
+      }
+    ]
+  }
+}

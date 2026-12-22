@@ -1,0 +1,31 @@
+{
+ "type": "stacked",
+ "title": "A very long title that has to wrap over more than one line because it says far too much",
+ "source": "sample data",
+ "data": {
+  "series": [
+   "outcomes that finished without any problem at all on the first try",
+   "everything that did not finish"
+  ],
+  "rows": [
+   {
+    "label": "A very long row label that goes on well past any sensible column width for a chart",
+    "values": [
+     3,
+     1
+    ]
+   },
+   {
+    "label": "src/components/dashboard/widgets/charts/RevenueBreakdownChartContainer.tsx",
+    "values": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "callout": {
+  "value": "75%",
+  "label": "finished without any problem"
+ }
+}

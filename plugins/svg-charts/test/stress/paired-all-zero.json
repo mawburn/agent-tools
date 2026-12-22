@@ -1,0 +1,27 @@
+{
+  "type": "paired",
+  "title": "all-zero",
+  "source": "sample data",
+  "data": {
+    "series": [
+      "before",
+      "after"
+    ],
+    "rows": [
+      {
+        "label": "a",
+        "values": [
+          0,
+          0
+        ]
+      },
+      {
+        "label": "b",
+        "values": [
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}

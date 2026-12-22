@@ -1,0 +1,25 @@
+{
+  "type": "stats",
+  "title": "T",
+  "source": "sample data",
+  "data": [
+    {
+      "label": "Time spent waiting for the database server to answer, replica A",
+      "from": 1,
+      "to": 2,
+      "better": "up"
+    },
+    {
+      "label": "Time spent waiting for the database server to answer, replica B",
+      "from": 1,
+      "to": 2,
+      "better": "up"
+    },
+    {
+      "label": "C",
+      "from": 1,
+      "to": 2,
+      "better": "up"
+    }
+  ]
+}

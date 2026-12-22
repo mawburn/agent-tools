@@ -1,0 +1,16 @@
+{
+  "type": "stacked",
+  "kicker": "Stacked bar · shares compared",
+  "title": "Branch wins more bot runs",
+  "subtitle": "Outcome of each campaign run",
+  "source": "sample data · npm run playtest",
+  "callout": { "value": "69%", "label": "branch win rate, from 52%" },
+  "unit": "runs",
+  "data": {
+    "series": ["won", "lost", "timeout"],
+    "rows": [
+      { "label": "Main", "values": [104, 71, 25] },
+      { "label": "Branch", "values": [138, 49, 13] }
+    ]
+  }
+}

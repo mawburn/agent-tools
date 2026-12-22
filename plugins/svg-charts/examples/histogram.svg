@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 366" width="720" role="img">
+<title>Most hits land between 30 and 60</title><desc>312 values, counted by bin: 0 to 10: 4, 10 to 20: 12, 20 to 30: 28, 30 to 40: 51, 40 to 50: 74, 50 to 60: 66, 60 to 70: 43, 70 to 80: 22, 80 to 90: 9, 90 to 100: 3; median 46</desc>
+<style>
+svg:root{--bg:#0a1710;--bg2:#050d08;--out:#020503;--ink:#f4fbf1;--ink2:#c3d6c0;--ink3:#86a085;--line:rgb(244 251 241/.18);--hair:rgb(244 251 241/.08);--mint:#9cf0a4;--gold:#f5d76e;--sky:#5cc8ff;--purple:#b57bff;--pale:#e9f5c0}
+@media (prefers-color-scheme:light){svg:root{--bg:#f6faf3;--bg2:#e8f0e3;--out:#d9e3d3;--ink:#0f1f15;--ink2:#46584a;--ink3:#657868;--line:rgb(15 31 21/.16);--hair:rgb(15 31 21/.07);--mint:#17803f;--gold:#8a6800;--sky:#1a6fae;--purple:#6a2fd0;--pale:#2b3a30}}
+text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums;fill:var(--ink)}
+.kick{font-family:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,monospace;font-size:11px;font-weight:600;letter-spacing:0.12em;fill:var(--ink2)}
+.title{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-size:23px;font-weight:600;letter-spacing:-0.01em;fill:var(--ink)}
+.sub{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13.5px;font-weight:400;letter-spacing:0em;fill:var(--ink2)}
+.lab{font-family:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,monospace;font-size:11px;font-weight:400;letter-spacing:0em;fill:var(--ink2)}
+.li{font-family:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,monospace;font-size:12.5px;font-weight:400;letter-spacing:0em;fill:var(--ink)}
+.num{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-size:15px;font-weight:600;letter-spacing:0em;fill:var(--ink)}
+.call{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-size:36px;font-weight:600;letter-spacing:-0.02em;fill:var(--ink)}
+.big{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-size:38px;font-weight:600;letter-spacing:-0.02em;fill:var(--ink)}
+.row{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:12.5px;font-weight:400;letter-spacing:0em;fill:var(--ink)}
+.key{font-family:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,monospace;font-size:11px;font-weight:400;letter-spacing:0em;fill:var(--ink)}
+.pill{font-family:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,monospace;font-size:12px;font-weight:600;letter-spacing:0em;fill:var(--ink)}
+.seg{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:12.5px;font-weight:600;letter-spacing:0em;fill:var(--bg)}
+.s0{stop-color:var(--bg)}.s1{stop-color:var(--bg2)}.callout{fill:var(--purple)}
+.card{fill:url(#card);stroke:var(--line)}.hair{stroke:var(--line);fill:none}.track{fill:var(--hair)}
+@media (min-width:760px){svg:root{position:absolute;inset:0;margin:auto;background:var(--out)}}
+.zl{display:none;cursor:zoom-in}.zl0{display:inline}.zl4{cursor:zoom-out}.zt{scroll-margin:50vh 50vw}svg:root:has(#z1:target){width:1080px;height:549px;inset:0 0 auto;margin:max(0px,calc((100vh - 549px)/2)) auto 0}svg:root:has(#z1:target) .zl0{display:none}svg:root:has(#z1:target) .zl1{display:inline}svg:root:has(#z2:target){width:1440px;height:732px;inset:0 0 auto;margin:max(0px,calc((100vh - 732px)/2)) auto 0}svg:root:has(#z2:target) .zl0{display:none}svg:root:has(#z2:target) .zl2{display:inline}svg:root:has(#z3:target){width:2160px;height:1098px;inset:0 0 auto;margin:max(0px,calc((100vh - 1098px)/2)) auto 0}svg:root:has(#z3:target) .zl0{display:none}svg:root:has(#z3:target) .zl3{display:inline}svg:root:has(#z4:target){width:2880px;height:1464px;inset:0 0 auto;margin:max(0px,calc((100vh - 1464px)/2)) auto 0}svg:root:has(#z4:target) .zl0{display:none}svg:root:has(#z4:target) .zl4{display:inline}</style>
+<defs><linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="s0"/><stop offset="1" class="s1"/></linearGradient><filter id="gp" x="-20%" y="-40%" width="140%" height="180%"><feDropShadow dx="0" dy="0" stdDeviation="6" style="flood-color:var(--purple);flood-opacity:.45"/></filter></defs>
+<rect class="card" x=".5" y=".5" width="719" height="365" rx="16"/>
+<text class="kick" x="28" y="52" data-max="557">HISTOGRAM · DISTRIBUTION</text>
+<text class="title" x="28" y="82" data-max="557">Most hits land between 30 and 60</text>
+<text class="sub" x="28" y="104" data-max="557">Damage per hit, 312 hits across 40 battles</text>
+<rect class="callout" x="656" y="44" width="36" height="4" rx="2" filter="url(#gp)"/>
+<text class="call" x="692" y="86" text-anchor="end" data-max="88">46</text>
+<text class="lab" x="692" y="104" text-anchor="end" data-max="88">median damage</text>
+<path class="hair" d="M52 284.5H692"/><text class="lab" x="42" y="288" text-anchor="end" data-max="14">0</text>
+<path class="hair" d="M52 247H692" stroke-dasharray="2 5"/><text class="lab" x="42" y="250.5" text-anchor="end" data-max="14">20</text>
+<path class="hair" d="M52 209.5H692" stroke-dasharray="2 5"/><text class="lab" x="42" y="213" text-anchor="end" data-max="14">40</text>
+<path class="hair" d="M52 172H692" stroke-dasharray="2 5"/><text class="lab" x="42" y="175.5" text-anchor="end" data-max="14">60</text>
+<path class="hair" d="M52 134.5H692" stroke-dasharray="2 5"/><text class="lab" x="42" y="138" text-anchor="end" data-max="14">80</text>
+<rect class="bin" x="55.5" y="277" width="57" height="6.5" rx="3.3" fill-opacity=".4" style="fill:var(--mint);stroke:var(--mint)"/><rect class="bin" x="119.5" y="262" width="57" height="21.5" rx="4.5" fill-opacity=".4" style="fill:var(--mint);stroke:var(--mint)"/><rect class="bin" x="183.5" y="232" width="57" height="51.5" rx="4.5" fill-opacity=".4" style="fill:var(--mint);stroke:var(--mint)"/><rect class="bin" x="247" y="188.4" width="58" height="95.6" rx="5" style="fill:var(--mint)"/><rect class="bin" x="311" y="145.3" width="58" height="138.7" rx="5" style="fill:var(--mint)"/><rect class="bin" x="375" y="160.3" width="58" height="123.7" rx="5" style="fill:var(--mint)"/><rect class="bin" x="439.5" y="203.9" width="57" height="79.6" rx="4.5" fill-opacity=".4" style="fill:var(--mint);stroke:var(--mint)"/><rect class="bin" x="503.5" y="243.3" width="57" height="40.2" rx="4.5" fill-opacity=".4" style="fill:var(--mint);stroke:var(--mint)"/><rect class="bin" x="567.5" y="267.6" width="57" height="15.9" rx="4.5" fill-opacity=".4" style="fill:var(--mint);stroke:var(--mint)"/><rect class="bin" x="631.5" y="278.9" width="57" height="4.6" rx="2.3" fill-opacity=".4" style="fill:var(--mint);stroke:var(--mint)"/>
+<text class="lab" x="52" y="304" text-anchor="middle" data-max="7">0</text><text class="lab" x="116" y="304" text-anchor="middle" data-max="14">10</text><text class="lab" x="180" y="304" text-anchor="middle" data-max="14">20</text><text class="lab" x="244" y="304" text-anchor="middle" data-max="14">30</text><text class="lab" x="308" y="304" text-anchor="middle" data-max="14">40</text><text class="lab" x="372" y="304" text-anchor="middle" data-max="14">50</text><text class="lab" x="436" y="304" text-anchor="middle" data-max="14">60</text><text class="lab" x="500" y="304" text-anchor="middle" data-max="14">70</text><text class="lab" x="564" y="304" text-anchor="middle" data-max="14">80</text><text class="lab" x="628" y="304" text-anchor="middle" data-max="14">90</text><text class="lab" x="681.8" y="304" text-anchor="middle" data-max="21">100</text>
+<path d="M346.4 119V284" fill="none" style="stroke:var(--bg)" stroke-width="5"/>
+<path class="median" d="M346.4 119V284" fill="none" style="stroke:var(--ink)" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text class="key" x="354.4" y="127" data-max="61">median 46</text>
+<path class="hair" d="M28 319.5H692"/>
+<text class="lab" x="28" y="344" data-max="664">sample data · seed 7</text>
+<rect class="zt" id="z1" x="360" y="183" width="1" height="1" fill="none"/><rect class="zt" id="z2" x="360" y="183" width="1" height="1" fill="none"/><rect class="zt" id="z3" x="360" y="183" width="1" height="1" fill="none"/><rect class="zt" id="z4" x="360" y="183" width="1" height="1" fill="none"/><a href="#z1" class="zl zl0"><rect width="100%" height="100%" fill="#000" fill-opacity="0"/></a><a href="#z2" class="zl zl1"><rect width="100%" height="100%" fill="#000" fill-opacity="0"/></a><a href="#z3" class="zl zl2"><rect width="100%" height="100%" fill="#000" fill-opacity="0"/></a><a href="#z4" class="zl zl3"><rect width="100%" height="100%" fill="#000" fill-opacity="0"/></a><a href="#" class="zl zl4"><rect width="100%" height="100%" fill="#000" fill-opacity="0"/></a>
+</svg>

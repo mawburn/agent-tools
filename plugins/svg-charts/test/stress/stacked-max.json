@@ -1,0 +1,117 @@
+{
+  "type": "stacked",
+  "title": "Five outcomes across ten suites",
+  "source": "sample data",
+  "data": {
+    "series": [
+      "passed",
+      "failed",
+      "skipped",
+      "timed out",
+      "cancelled"
+    ],
+    "rows": [
+      {
+        "label": "suite 1",
+        "values": [
+          40,
+          25,
+          15,
+          10,
+          4
+        ]
+      },
+      {
+        "label": "suite 2",
+        "values": [
+          41,
+          25,
+          15,
+          10,
+          4
+        ]
+      },
+      {
+        "label": "suite 3",
+        "values": [
+          42,
+          25,
+          15,
+          10,
+          4
+        ]
+      },
+      {
+        "label": "suite 4",
+        "values": [
+          43,
+          25,
+          15,
+          10,
+          4
+        ]
+      },
+      {
+        "label": "suite 5",
+        "values": [
+          44,
+          25,
+          15,
+          10,
+          4
+        ]
+      },
+      {
+        "label": "suite 6",
+        "values": [
+          45,
+          25,
+          15,
+          10,
+          4
+        ]
+      },
+      {
+        "label": "suite 7",
+        "values": [
+          46,
+          25,
+          15,
+          10,
+          4
+        ]
+      },
+      {
+        "label": "suite 8",
+        "values": [
+          47,
+          25,
+          15,
+          10,
+          4
+        ]
+      },
+      {
+        "label": "suite 9",
+        "values": [
+          48,
+          25,
+          15,
+          10,
+          4
+        ]
+      },
+      {
+        "label": "suite 10",
+        "values": [
+          49,
+          25,
+          15,
+          10,
+          4
+        ]
+      }
+    ]
+  },
+  "unit": "runs"
+}

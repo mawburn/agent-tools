@@ -2,5 +2,11 @@
   "name": "agent-tools",
   "owner": { "name": "mawburn" },
   "description": "Tools that coding agents run",
-  "plugins": []
+  "plugins": [
+    {
+      "name": "svg-charts",
+      "source": "./plugins/svg-charts",
+      "description": "Turns a small JSON spec into a readable SVG chart, light and dark"
+    }
+  ]
 }

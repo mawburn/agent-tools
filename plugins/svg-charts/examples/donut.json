@@ -1,0 +1,14 @@
+{
+  "type": "donut",
+  "kicker": "Donut · parts of a whole",
+  "title": "Code and art are three quarters of the build",
+  "subtitle": "dist/ by kind, gzipped",
+  "source": "sample data · npm run build",
+  "unit": "KB",
+  "data": [
+    { "label": "Code", "value": 412 },
+    { "label": "Art", "value": 296 },
+    { "label": "Data", "value": 188 },
+    { "label": "Audio", "value": 74 }
+  ]
+}

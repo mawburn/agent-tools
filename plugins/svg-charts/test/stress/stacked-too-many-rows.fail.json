@@ -1,0 +1,90 @@
+{
+ "type": "stacked",
+ "title": "T",
+ "source": "sample data",
+ "data": {
+  "series": [
+   "a",
+   "b"
+  ],
+  "rows": [
+   {
+    "label": "row 1",
+    "values": [
+     1,
+     1
+    ]
+   },
+   {
+    "label": "row 2",
+    "values": [
+     1,
+     1
+    ]
+   },
+   {
+    "label": "row 3",
+    "values": [
+     1,
+     1
+    ]
+   },
+   {
+    "label": "row 4",
+    "values": [
+     1,
+     1
+    ]
+   },
+   {
+    "label": "row 5",
+    "values": [
+     1,
+     1
+    ]
+   },
+   {
+    "label": "row 6",
+    "values": [
+     1,
+     1
+    ]
+   },
+   {
+    "label": "row 7",
+    "values": [
+     1,
+     1
+    ]
+   },
+   {
+    "label": "row 8",
+    "values": [
+     1,
+     1
+    ]
+   },
+   {
+    "label": "row 9",
+    "values": [
+     1,
+     1
+    ]
+   },
+   {
+    "label": "row 10",
+    "values": [
+     1,
+     1
+    ]
+   },
+   {
+    "label": "row 11",
+    "values": [
+     1,
+     1
+    ]
+   }
+  ]
+ }
+}

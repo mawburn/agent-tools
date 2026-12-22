@@ -1,0 +1,21 @@
+{
+  "type": "stats",
+  "title": "T",
+  "source": "sample data",
+  "data": [
+    {
+      "label": "Build time",
+      "from": 120,
+      "to": 95,
+      "better": "down",
+      "unit": "s"
+    },
+    {
+      "label": "Bundle size",
+      "from": 310,
+      "to": 355,
+      "better": "down",
+      "unit": "KB"
+    }
+  ]
+}

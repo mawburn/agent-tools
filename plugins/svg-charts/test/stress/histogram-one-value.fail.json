@@ -1,0 +1,10 @@
+{
+  "type": "histogram",
+  "title": "Histogram one-value.fail",
+  "source": "sample data",
+  "data": {
+    "values": [
+      1
+    ]
+  }
+}

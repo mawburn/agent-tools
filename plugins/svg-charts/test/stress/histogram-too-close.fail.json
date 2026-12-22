@@ -1,0 +1,12 @@
+{
+  "type": "histogram",
+  "title": "Histogram too-close.fail",
+  "source": "sample data",
+  "data": {
+    "values": [
+      5.0001,
+      5.0002,
+      5.0003
+    ]
+  }
+}

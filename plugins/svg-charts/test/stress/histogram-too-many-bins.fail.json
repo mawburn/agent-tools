@@ -1,0 +1,12 @@
+{
+  "type": "histogram",
+  "title": "Histogram too-many-bins.fail",
+  "source": "sample data",
+  "data": {
+    "values": [
+      1,
+      2
+    ],
+    "bins": 31
+  }
+}

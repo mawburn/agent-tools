@@ -1,0 +1,20 @@
+{
+ "type": "stacked",
+ "title": "T",
+ "source": "sample data",
+ "data": {
+  "series": [
+   "the number of runs that ended in a win A",
+   "the number of runs that ended in a win B"
+  ],
+  "rows": [
+   {
+    "label": "row 1",
+    "values": [
+     1,
+     1
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+name: test-personas
+
+on:
+  push:
+    branches: [main]
+    paths: ['plugins/test-personas/**', '.github/workflows/test-personas.yml']
+  pull_request:
+    paths: ['plugins/test-personas/**', '.github/workflows/test-personas.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22.18.0
+      # svg-charts.yml runs the packaging tests and the type check for every plugin.
+      - run: node --test "plugins/test-personas/test/*.test.mts"

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Borrowbox</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0; color: #1d2733; background: #f6f7f9 }
+  header { background: #1f5f5b; color: #fff; padding: 16px 32px; display: flex; gap: 24px; align-items: center }
+  header h1 { font-size: 22px; margin: 0 auto 0 0 }
+  header button { background: none; border: 0; color: #fff; text-decoration: underline }
+  main { max-width: 860px; margin: 24px auto; padding: 0 16px }
+  button, input, select { font: inherit; padding: 6px 12px }
+  li, .card { background: #fff; border: 1px solid #d5dbe1; border-radius: 8px; padding: 12px 16px; margin: 8px 0; list-style: none; display: flex; gap: 12px; align-items: center }
+  li span:first-child { margin-right: auto }
+  ul { padding: 0 }
+  label { display: block; margin: 12px 0 }
+  .error { color: #a11 }
+  .loan { position: relative; height: 24px }
+  .loan .return { position: absolute; left: 90px; top: 8px }
+</style>
+<header>
+  <h1>Borrowbox</h1>
+  <button data-page="tools">Tools</button>
+  <button data-page="basket">Basket (<span id="count">0</span>)</button>
+  <button data-page="loans">My loans</button>
+</header>
+<main></main>
+<script>
+  const TOOLS = [['Cordless drill', 4], ['Hedge trimmer', 6], ['Tile cutter', 9], ['Step ladder', 3], ['Wet vacuum', 7], ['Pressure washer', 12]]
+  const main = document.querySelector('main')
+  const loans = JSON.parse(localStorage.getItem('loans') ?? '[]')
+  let basket = []
+  let total = 0
+  let message = ''
+  let query = ''
+  let page = 'tools'
+
+  const plural = (days) => `${days} day${days > 1 ? 's' : ''}`
+  const toolRow = ([name, price], i) => `<li><span>${name}</span><span>$${price} a day</span>
+    <select aria-label="Days for ${name}" id="days${i}">${[1, 2, 3, 7].map((d) => `<option value="${d}">${plural(d)}</option>`).join('')}</select>
+    <button data-add="${i}">Add</button></li>`
+  const basketRow = (item, i) => `<li><span>${item.name}, ${plural(item.days)}</span><span>$${item.cost}</span>
+    <button data-remove="${i}">Remove</button></li>`
+  const loanCard = (loan, i) => `<div class="card"><div class="loan">Pickup ${loan.date}: ${loan.items.join(', ')}
+    <button class="return" data-return="${i}">Return</button></div></div>`
+
+  const pages = {
+    tools: () => `<h2>Borrow a tool from your neighbors</h2>
+      <p>Pick up to three tools. Your basket is saved on this device until you check out.</p>
+      <input id="search" placeholder="Search tools">
+      <p class="error" role="alert">${message}</p>
+      <ul>${TOOLS.map((tool, i) => (tool[0].includes(query) ? toolRow(tool, i) : '')).join('') || '<p>No tools found.</p>'}</ul>`,
+    basket: () => basket.length
+      ? `<h2>Your basket</h2><ul>${basket.map(basketRow).join('')}</ul><p><b>Total: $${total}</b></p>
+        <form novalidate>
+          <label>Name <input name="name"></label>
+          <label>Email <input name="email"></label>
+          <label>Pickup date <input name="date" type="date"></label>
+          <p class="error" role="alert"></p>
+          <button>Confirm loan</button>
+        </form>`
+      : '<h2>Your basket</h2><p>Nothing here yet.</p>',
+    loans: () => `<h2>My loans</h2>${loans.map(loanCard).join('') || '<p>No loans yet.</p>'}`,
+  }
+
+  function show(next = page, text = '') {
+    page = next
+    message = text
+    main.innerHTML = pages[page]()
+    document.querySelector('#count').textContent = basket.length
+    const search = document.querySelector('#search')
+    if (search) search.value = query
+  }
+  const save = () => localStorage.setItem('loans', JSON.stringify(loans))
+
+  document.addEventListener('input', (event) => {
+    if (event.target.id !== 'search') return
+    query = event.target.value
+    show()
+    document.querySelector('#search').focus()
+  })
+
+  document.addEventListener('click', ({ target }) => {
+    if (target.dataset.page) show(target.dataset.page)
+    if (target.dataset.add) {
+      if (basket.length === 3) return show('tools', 'Three tools is the limit for one loan.')
+      const [name, price] = TOOLS[target.dataset.add]
+      const days = Number(target.closest('li').querySelector('select').value)
+      basket.push({ name, days, cost: price * days })
+      total += price * days
+      show()
+    }
+    if (target.dataset.remove) {
+      basket.splice(target.dataset.remove, 1)
+      show()
+    }
+    if (target.dataset.return) {
+      loans.splice(target.dataset.return, 1)
+      save()
+      show()
+    }
+  })
+
+  document.addEventListener('submit', (event) => {
+    event.preventDefault()
+    const { name, email, date } = Object.fromEntries(new FormData(event.target))
+    const fail = (text) => { event.target.querySelector('.error').textContent = text }
+    if (!name) return fail('Please enter your name.')
+    if (!email.includes('@')) return fail('Please enter your name.')
+    if (!date) return fail('Please choose a pickup date.')
+    loans.push({ date, items: basket.map((item) => item.name) })
+    save()
+    // A pause, as a real server would have, before the basket empties.
+    setTimeout(() => {
+      basket = []
+      total = 0
+      show('loans')
+    }, 600)
+  })
+
+  show()
+</script>
+</html>

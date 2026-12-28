@@ -7,6 +7,11 @@
       "name": "svg-charts",
       "source": "./plugins/svg-charts/plugin",
       "description": "Turns a small JSON spec into a readable SVG chart, light and dark"
+    },
+    {
+      "name": "test-personas",
+      "source": "./plugins/test-personas/plugin",
+      "description": "Invented QA testers with different attitudes and depths try your app, command-line tool or docs and report back"
     }
   ]
 }

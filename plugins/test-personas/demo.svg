@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="537" viewBox="0 0 720 537" role="img" aria-labelledby="title desc">
+<title id="title">test-personas in Claude Code: start a test, keep working, then ask a tester</title>
+<desc id="desc">A Mac terminal window showing one Claude Code session that scrolls up from the bottom, in three steps. A caption under the window names each step. 1, start a test with two invented testers: you run test-personas on Borrowbox with Rowan and Odell, and say go. 2, keep working while they test: Claude fixes a typo in your README; four minutes later the report lists that past pickup dates are accepted, a confirmed loan loses its details, and nothing says the loan went through. 3, ask a tester what they did and what they think: you ask Rowan why they tried a date in the past, and Rowan answers that they did it on purpose, because the date field gave no hint about which dates are allowed. You ask what they would fix first, and Rowan says to reject pickup dates in the past: they got a loan for 2026-12-01 when today is 2026-12-27. Last, you ask Rowan for their honest opinion: would you lend your own tools through this? Rowan says no, not yet. From the borrower side, the loan record is too thin to trust with their drill: it dropped the days and price they picked, and it accepted a pickup date in the past. The basket and pricing worked, so it could get there.</desc>
+<!--
+  Timing, in seconds from the loop start. The loop length is the dur of #loop.
+  Transcript: rows are 25px apart. A row appears when its opacity "set" ends (that dur IS the time).
+  At the same time one line in #scroll moves everything up: translate = (42 - newest row) x 25.
+  A message of two lines makes the input box one row taller while it is there (#grow).
+  Input box: pasted text and cursor move use begin="loop.begin+PASTE" dur="ENTER minus PASTE";
+  the sent copy in the transcript appears at ENTER. Paste on a whole second so the cursor is lit.
+  Captions (below the window): 1 = 0 to 8, 2 = 8 to 16, 3 = 16 to 51.
+  Each has its own background, so it can be read on any page.
+  Without animation the file shows the finished session.
+  Terminal text is on a 9.4px grid: textLength = characters x 9.4. Change it with the words.
+-->
+<style>
+/* fg, fg2, msg, line and claude are Claude Code's own theme colors. ours is for the caption. */
+svg{--bg:#1e1e1e;--bar:#3a3a3a;--edge:#646464;--fg:#fff;--fg2:#999;--msg:#373737;--line:#888;--claude:#d77757;--ours:#f0c85a}
+@media (prefers-color-scheme:light){svg{--bg:#fff;--bar:#e6e6e6;--edge:#b0b0b0;--fg:#000;--fg2:#666;--msg:#f0f0f0;--line:#8a8a8a;--ours:#7d5700}}
+text{font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;fill:var(--fg);white-space:pre}
+.b{font-weight:700}
+.dim{fill:var(--fg2)}
+.ui{font:15px system-ui,-apple-system,"Segoe UI",sans-serif;fill:var(--fg2);text-anchor:middle}
+.title{font-weight:700;fill:var(--fg)}
+.step{font:700 19px system-ui,-apple-system,"Segoe UI",sans-serif}
+.label{fill:var(--bar)}
+.msg{fill:var(--msg)}
+.rule{fill:none;stroke:var(--edge)}
+.chev{fill:none;stroke:var(--fg);stroke-width:2.5}
+.dimline{stroke:var(--fg2)}
+.pause{stroke:var(--fg2);stroke-width:2.5}
+.claude{fill:var(--claude)}
+.ours{fill:var(--ours)}
+.box{fill:none;stroke:var(--line)}
+.caret{fill:var(--fg)}
+@media (prefers-reduced-motion:reduce){
+#scroll,#grow{transform:none!important}
+#cap1,#cap2,.live{display:none}
+#cap3,.l{opacity:1!important}
+.caret{opacity:1!important;x:58.8px!important}
+}
+</style>
+<defs>
+<filter id="shadow" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dy="5" stdDeviation="5.5" flood-opacity=".35"/></filter>
+<clipPath id="view"><rect x="18" y="51" width="684" height="350"/></clipPath>
+</defs>
+<g><animate id="loop" attributeName="visibility" values="visible;visible" begin="0s;loop.end" dur="51s"/></g>
+
+<rect x="18" y="10" width="684" height="455" rx="10" style="fill:var(--bg)" filter="url(#shadow)"/>
+<path style="fill:var(--bar)" d="M18 46V20a10 10 0 0 1 10-10h664a10 10 0 0 1 10 10v26z"/>
+<path class="rule" d="M18 46.5h684"/>
+<circle cx="38" cy="28" r="6" fill="#ff5f57"/><circle cx="58" cy="28" r="6" fill="#febc2e"/><circle cx="78" cy="28" r="6" fill="#28c840"/>
+<text class="ui title" x="360" y="33">Claude Code — borrowbox</text>
+<g clip-path="url(#view)">
+<g id="scroll">
+<animateTransform attributeName="transform" type="translate" from="0 1025" to="0 1025" begin="loop.begin" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 975" to="0 975" begin="loop.begin+3.5s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 950" to="0 950" begin="loop.begin+3.7s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 875" to="0 875" begin="loop.begin+4s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 850" to="0 850" begin="loop.begin+4.3s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 800" to="0 800" begin="loop.begin+6.6s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 750" to="0 750" begin="loop.begin+6.9s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 700" to="0 700" begin="loop.begin+10.2s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 650" to="0 650" begin="loop.begin+10.5s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 625" to="0 625" begin="loop.begin+11s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 575" to="0 575" begin="loop.begin+12s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 525" to="0 525" begin="loop.begin+12.5s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 500" to="0 500" begin="loop.begin+12.8s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 475" to="0 475" begin="loop.begin+13s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 450" to="0 450" begin="loop.begin+13.2s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 400" to="0 400" begin="loop.begin+19.2s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 325" to="0 325" begin="loop.begin+19.5s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 275" to="0 275" begin="loop.begin+28.2s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 200" to="0 200" begin="loop.begin+28.5s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 175" to="0 175" begin="loop.begin+36s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 125" to="0 125" begin="loop.begin+37.2s" dur="51s"/>
+<animateTransform attributeName="transform" type="translate" from="0 0" to="0 0" begin="loop.begin+37.5s" dur="51s"/>
+
+<!-- step 1 -->
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="3.2s"/>
+<rect class="msg" x="32" y="-699" width="660" height="50"/>
+<path class="chev dimline" d="M41 -693l6 5.5-6 5.5"/>
+<text x="58.8" y="-682" textLength="573.4">/test-personas:test-personas Borrowbox, with Rowan and Odell,</text>
+<text x="58.8" y="-657" textLength="37.6">skim</text>
+</g>
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="3.5s"/>
+<circle class="claude" cx="44.5" cy="-612" r="4.5"/>
+<text class="b" x="58.8" y="-607" textLength="47">Rowan</text>
+<text x="124.6" y="-607" textLength="122.2">38, they/them</text>
+<text x="275" y="-607" textLength="150.4">blunt, skeptical</text>
+<text class="dim" x="472.4" y="-607" textLength="150.4">up to 20 actions</text>
+</g>
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="3.7s"/>
+<text class="b" x="58.8" y="-582" textLength="47">Odell</text>
+<text x="124.6" y="-582" textLength="94">67, he/him</text>
+<text x="275" y="-582" textLength="178.6">cheerful, merciless</text>
+<text class="dim" x="472.4" y="-582" textLength="150.4">up to 20 actions</text>
+</g>
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="4s"/>
+<text x="58.8" y="-532" textLength="347.8">Job: borrow tools and see your loans.</text>
+<text x="58.8" y="-507" textLength="291.4">Can a stranger do that unaided?</text>
+</g>
+<text class="l" x="58.8" y="-482" textLength="131.6"><set attributeName="opacity" to="0" begin="loop.begin" dur="4.3s"/>Shall I start?</text>
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="6.6s"/>
+<rect class="msg" x="32" y="-449" width="660" height="25"/>
+<path class="chev dimline" d="M41 -443l6 5.5-6 5.5"/>
+<text x="58.8" y="-432" textLength="18.8">go</text>
+</g>
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="6.9s"/>
+<circle class="claude" cx="44.5" cy="-387" r="4.5"/>
+<text x="58.8" y="-382" textLength="394.8">Rowan and Odell are testing Borrowbox now.</text>
+</g>
+<!-- step 2 -->
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="10.2s"/>
+<rect class="msg" x="32" y="-349" width="660" height="25"/>
+<path class="chev dimline" d="M41 -343l6 5.5-6 5.5"/>
+<text x="58.8" y="-332" textLength="404.2">While they work, fix the typo in the README</text>
+</g>
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="10.5s"/>
+<circle class="claude" cx="44.5" cy="-287" r="4.5"/>
+<text x="58.8" y="-282" textLength="582.8">I fixed the typo in README.md: "nieghbors" is now "neighbors".</text>
+</g>
+<text class="l" x="58.8" y="-257" textLength="282"><set attributeName="opacity" to="0" begin="loop.begin" dur="11s"/>The testers are still working.</text>
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="12s"/>
+<path class="rule" stroke-dasharray="3 5" d="M40 -211.5H276M444 -211.5H684"/>
+<text class="ui" x="360" y="-207">4 minutes later</text>
+</g>
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="12.5s"/>
+<circle class="claude" cx="44.5" cy="-162" r="4.5"/>
+<text x="58.8" y="-157" textLength="441.8">The test is finished and the report is written.</text>
+</g>
+<text class="l" x="58.8" y="-132" textLength="319.6"><set attributeName="opacity" to="0" begin="loop.begin" dur="12.8s"/>1. Past pickup dates are accepted.</text>
+<text class="l" x="58.8" y="-107" textLength="357.2"><set attributeName="opacity" to="0" begin="loop.begin" dur="13s"/>2. A confirmed loan loses its details.</text>
+<text class="l" x="58.8" y="-82" textLength="357.2"><set attributeName="opacity" to="0" begin="loop.begin" dur="13.2s"/>3. Nothing says the loan went through.</text>
+<!-- step 3 -->
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="19.2s"/>
+<rect class="msg" x="32" y="-49" width="660" height="25"/>
+<path class="chev dimline" d="M41 -43l6 5.5-6 5.5"/>
+<text x="58.8" y="-32" textLength="507.6">Ask Rowan what made them try a pickup date in the past</text>
+</g>
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="19.5s"/>
+<circle class="claude" cx="44.5" cy="13" r="4.5"/>
+<text class="b" x="58.8" y="18" textLength="56.4">Rowan:</text>
+<text x="124.6" y="18" textLength="526.4">I tried the past date on purpose, because the date field</text>
+<text x="58.8" y="43" textLength="404.2">gave no hint about which dates are allowed.</text>
+</g>
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="28.2s"/>
+<rect class="msg" x="32" y="76" width="660" height="25"/>
+<path class="chev dimline" d="M41 82l6 5.5-6 5.5"/>
+<text x="58.8" y="93" textLength="253.8">What would Rowan fix first?</text>
+</g>
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="28.5s"/>
+<circle class="claude" cx="44.5" cy="138" r="4.5"/>
+<text class="b" x="58.8" y="143" textLength="56.4">Rowan:</text>
+<text x="124.6" y="143" textLength="526.4">First fix: reject pickup dates in the past. I got a loan</text>
+<text x="58.8" y="168" textLength="376">for 2026-12-01 when today is 2026-12-27.</text>
+</g>
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="37.2s"/>
+<rect class="msg" x="32" y="201" width="660" height="50"/>
+<path class="chev dimline" d="M41 207l6 5.5-6 5.5"/>
+<text x="58.8" y="218" textLength="554.6">Ask Rowan for their honest opinion: would you lend your own</text>
+<text x="58.8" y="243" textLength="178.6">tools through this?</text>
+</g>
+<g class="l"><set attributeName="opacity" to="0" begin="loop.begin" dur="37.5s"/>
+<circle class="claude" cx="44.5" cy="288" r="4.5"/>
+<text class="b" x="58.8" y="293" textLength="56.4">Rowan:</text>
+<text x="124.6" y="293" textLength="517">No, not yet. From the borrower side, the loan record is</text>
+<text x="58.8" y="318" textLength="582.8">too thin to trust with my drill. It dropped the days and price</text>
+<text x="58.8" y="343" textLength="592.2">I picked, and it accepted a pickup date in the past. The basket</text>
+<text x="58.8" y="368" textLength="394.8">and pricing worked, so it could get there.</text>
+</g>
+</g>
+</g>
+
+<g>
+<path class="box" d="M28 433.5H692"/>
+<g id="grow">
+<animateTransform attributeName="transform" type="translate" from="0 -25" to="0 -25" begin="loop.begin+2s" dur="1.2s"/>
+<animateTransform attributeName="transform" type="translate" from="0 -25" to="0 -25" begin="loop.begin+36s" dur="1.2s"/>
+<path class="box" d="M28 401.5H692"/>
+<path class="chev" d="M41 412.5l6 5.5-6 5.5"/>
+</g>
+<text opacity="0" class="live" x="58.8" y="398.5" textLength="573.4"><set attributeName="opacity" to="1" begin="loop.begin+2s" dur="1.2s"/>/test-personas:test-personas Borrowbox, with Rowan and Odell,</text>
+<text opacity="0" class="live" x="58.8" y="423.5" textLength="37.6"><set attributeName="opacity" to="1" begin="loop.begin+2s" dur="1.2s"/>skim</text>
+<text opacity="0" class="live" x="58.8" y="423.5" textLength="18.8"><set attributeName="opacity" to="1" begin="loop.begin+6s" dur="0.6s"/>go</text>
+<text opacity="0" class="live" x="58.8" y="423.5" textLength="404.2"><set attributeName="opacity" to="1" begin="loop.begin+9s" dur="1.2s"/>While they work, fix the typo in the README</text>
+<text opacity="0" class="live" x="58.8" y="423.5" textLength="507.6"><set attributeName="opacity" to="1" begin="loop.begin+18s" dur="1.2s"/>Ask Rowan what made them try a pickup date in the past</text>
+<text opacity="0" class="live" x="58.8" y="423.5" textLength="253.8"><set attributeName="opacity" to="1" begin="loop.begin+27s" dur="1.2s"/>What would Rowan fix first?</text>
+<text opacity="0" class="live" x="58.8" y="398.5" textLength="554.6"><set attributeName="opacity" to="1" begin="loop.begin+36s" dur="1.2s"/>Ask Rowan for their honest opinion: would you lend your own</text>
+<text opacity="0" class="live" x="58.8" y="423.5" textLength="178.6"><set attributeName="opacity" to="1" begin="loop.begin+36s" dur="1.2s"/>tools through this?</text>
+<rect class="caret" x="58.8" y="408.5" width="9.4" height="20">
+<set attributeName="x" to="96.4" begin="loop.begin+2s" dur="1.2s"/>
+<set attributeName="x" to="77.6" begin="loop.begin+6s" dur="0.6s"/>
+<set attributeName="x" to="463" begin="loop.begin+9s" dur="1.2s"/>
+<set attributeName="x" to="566.4" begin="loop.begin+18s" dur="1.2s"/>
+<set attributeName="x" to="312.6" begin="loop.begin+27s" dur="1.2s"/>
+<set attributeName="x" to="237.4" begin="loop.begin+36s" dur="1.2s"/>
+<animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" begin="loop.begin" repeatCount="indefinite"/>
+<set attributeName="opacity" to="1" begin="loop.begin+2s" dur="1.2s"/>
+<set attributeName="opacity" to="1" begin="loop.begin+6s" dur="0.6s"/>
+<set attributeName="opacity" to="1" begin="loop.begin+9s" dur="1.2s"/>
+<set attributeName="opacity" to="1" begin="loop.begin+18s" dur="1.2s"/>
+<set attributeName="opacity" to="1" begin="loop.begin+27s" dur="1.2s"/>
+<set attributeName="opacity" to="1" begin="loop.begin+36s" dur="1.2s"/>
+</rect>
+<path class="pause" d="M42 443v11M47 443v11"/>
+<text class="dim" x="58.8" y="454" textLength="300.8">manual mode on · ? for shortcuts</text>
+</g>
+
+<rect x="18" y="10" width="684" height="455" rx="10" class="rule"/>
+
+<g id="cap1" opacity="0"><set attributeName="opacity" to="1" begin="loop.begin" dur="8s"/>
+<path class="label" d="M18 481h684v44H18z"/><path class="ours" d="M18 522h684v3H18z"/>
+<text class="step ours" x="36" y="509">1/3</text><text class="step" x="80" y="509">Start a test with two invented testers</text></g>
+<g id="cap2" opacity="0"><set attributeName="opacity" to="1" begin="loop.begin+8s" dur="8s"/>
+<path class="label" d="M18 481h684v44H18z"/><path class="ours" d="M18 522h684v3H18z"/>
+<text class="step ours" x="36" y="509">2/3</text><text class="step" x="80" y="509">Keep working while they test</text></g>
+<g id="cap3"><set attributeName="opacity" to="0" begin="loop.begin" dur="16s"/>
+<path class="label" d="M18 481h684v44H18z"/><path class="ours" d="M18 522h684v3H18z"/>
+<text class="step ours" x="36" y="509">3/3</text><text class="step" x="80" y="509">Ask a tester what they did and what they think</text></g>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "name": "test-personas",
+  "version": "0.1.0",
+  "description": "Invented QA testers with different attitudes and depths try your app, command-line tool or docs and report back.",
+  "author": { "name": "mawburn" },
+  "license": "MIT"
+}

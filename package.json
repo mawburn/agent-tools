@@ -1,7 +1,7 @@
 {
   "name": "agent-tools",
   "private": true,
-  "description": "Tools that coding agents run",
+  "description": "My little collection of plugins for AI agents",
   "license": "MIT",
   "scripts": {
     "typecheck": "tsc --noEmit"

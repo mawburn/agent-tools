@@ -1,6 +1,6 @@
-# agent-tools
+# Agent Tools
 
-Plugins for coding agents. Install only the ones you want.
+My little collection of plugins for AI agents. They install in Claude Code, Codex, Pi and any agent that reads skills. Take only the ones you want.
 
 - [test-personas](#test-personas): invented QA testers try your product
 - [svg-charts](#svg-charts): readable charts from a few numbers

@@ -1,7 +1,7 @@
 {
   "name": "agent-tools",
   "owner": { "name": "mawburn" },
-  "description": "Tools that coding agents run",
+  "description": "My little collection of plugins for AI agents",
   "plugins": [
     {
       "name": "svg-charts",
